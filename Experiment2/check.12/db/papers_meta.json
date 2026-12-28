@@ -1,0 +1,1064 @@
+[
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 0,
+    "snippet": "Deep Residual Learning for Image Recognition Kaiming He Xiangyu Zhang Shaoqing Ren Jian Sun Microsoft Research {kahe, v-xiangz, v-shren, jiansun}@microsoft.com Abstract Deeper neural networks are more difﬁcult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We expli"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 1,
+    "snippet": "from considerably increased depth. On the ImageNet dataset we evaluate residual nets with a depth of up to 152 layers—8× deeper than VGG nets [41] but still having lower complex- ity. An ensemble of these residual nets achieves 3.57% error on the ImageNet test set. This result won the 1st place on the ILSVRC 2015 classiﬁcation task. We also present analysis "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 2,
+    "snippet": "obtain a 28% relative im- provement on the COCO object detection dataset. Deep residual nets are foundations of our submissions to ILSVRC & COCO 2015 competitions1, where we also won the 1st places on the tasks of ImageNet detection, ImageNet local- ization, COCO detection, and COCO segmentation. 1. Introduction Deep convolutional neural networks [22, 21] ha"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 3,
+    "snippet": "be enriched by the number of stacked layers (depth). Recent evidence [41, 44] reveals that network depth is of crucial importance, and the leading results [41, 44, 13, 16] on the challenging ImageNet dataset [36] all exploit “very deep” [41] models, with a depth of sixteen [41] to thirty [16]. Many other non- trivial visual recognition tasks [8, 12, 7, 32, 2"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 4,
+    "snippet": "10 20 iter. (1e4) test error (%) 56-layer 20-layer 56-layer 20-layer Figure 1. Training error (left) and test error (right) on CIFAR-10 with 20-layer and 56-layer “plain” networks. The deeper network has higher training error, and thus test error. Similar phenomena on ImageNet is presented in Fig. 4. greatly beneﬁted from very deep models. Driven by the sign"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 5,
+    "snippet": "convergence from the beginning. This problem, however, has been largely addressed by normalized initial- ization [23, 9, 37, 13] and intermediate normalization layers [16], which enable networks with tens of layers to start con- verging for stochastic gradient descent (SGD) with back- propagation [22]. When deeper networks are able to start converging, a deg"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 6,
+    "snippet": "model leads to higher train- ing error, as reported in [11, 42] and thoroughly veriﬁed by our experiments. Fig. 1 shows a typical example. The degradation (of training accuracy) indicates that not all systems are similarly easy to optimize. Let us consider a shallower architecture and its deeper counterpart that adds more layers onto it. There exists a solut"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 7,
+    "snippet": "a deeper model should produce no higher training error than its shallower counterpart. But experiments show that our current solvers on hand are unable to ﬁnd solutions that 1 arXiv:1512.03385v1 [cs.CV] 10 Dec 2015 identity weight layer weight layer relu relu F(x)\u0001+\u0001x x F(x) x Figure 2. Residual learning: a building block. are comparably good or better than "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 8,
+    "snippet": "stacked layers directly ﬁt a desired underlying mapping, we explicitly let these lay- ers ﬁt a residual mapping. Formally, denoting the desired underlying mapping as H(x), we let the stacked nonlinear layers ﬁt another mapping of F(x) := H(x)−x. The orig- inal mapping is recast into F(x)+x. We hypothesize that it is easier to optimize the residual mapping th"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 9,
+    "snippet": "by a stack of nonlinear layers. The formulation of F(x)+x can be realized by feedfor- ward neural networks with “shortcut connections” (Fig. 2). Shortcut connections [2, 34, 49] are those skipping one or more layers. In our case, the shortcut connections simply perform identity mapping, and their outputs are added to the outputs of the stacked layers (Fig. 2"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 10,
+    "snippet": "common libraries (e.g., Caffe [19]) without modifying the solvers. We present comprehensive experiments on ImageNet [36] to show the degradation problem and evaluate our method. We show that: 1) Our extremely deep residual nets are easy to optimize, but the counterpart “plain” nets (that simply stack layers) exhibit higher training error when the depth incre"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 11,
+    "snippet": "optimization difﬁculties and the effects of our method are not just akin to a particular dataset. We present successfully trained models on this dataset with over 100 layers, and explore models with over 1000 layers. On the ImageNet classiﬁcation dataset [36], we obtain excellent results by extremely deep residual nets. Our 152- layer residual net is the dee"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 12,
+    "snippet": "ILSVRC 2015 classiﬁcation competition. The extremely deep rep- resentations also have excellent generalization performance on other recognition tasks, and lead us to further win the 1st places on: ImageNet detection, ImageNet localization, COCO detection, and COCO segmentation in ILSVRC & COCO 2015 competitions. This strong evidence shows that the residual l"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 13,
+    "snippet": "dictionary, and Fisher Vector [30] can be formulated as a probabilistic version [18] of VLAD. Both of them are powerful shallow representations for image re- trieval and classiﬁcation [4, 48]. For vector quantization, encoding residual vectors [17] is shown to be more effec- tive than encoding original vectors. In low-level vision and computer graphics, for "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 14,
+    "snippet": "a ﬁner scale. An alternative to Multigrid is hierarchical basis pre- conditioning [45, 46], which relies on variables that repre- sent residual vectors between two scales. It has been shown [3, 45, 46] that these solvers converge much faster than stan- dard solvers that are unaware of the residual nature of the solutions. These methods suggest that a good re"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 15,
+    "snippet": "training multi-layer perceptrons (MLPs) is to add a linear layer connected from the network input to the output [34, 49]. In [44, 24], a few interme- diate layers are directly connected to auxiliary classiﬁers for addressing vanishing/exploding gradients. The papers of [39, 38, 31, 47] propose methods for centering layer re- sponses, gradients, and propagate"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 16,
+    "snippet": "functions [15]. These gates are data-dependent and have parameters, in contrast to our identity shortcuts that are parameter-free. When a gated shortcut is “closed” (approaching zero), the layers in highway networks represent non-residual func- tions. On the contrary, our formulation always learns residual functions; our identity shortcuts are never closed, "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 17,
+    "snippet": "Learning Let us consider H(x) as an underlying mapping to be ﬁt by a few stacked layers (not necessarily the entire net), with x denoting the inputs to the ﬁrst of these layers. If one hypothesizes that multiple nonlinear layers can asymptoti- cally approximate complicated functions2, then it is equiv- alent to hypothesize that they can asymptotically approx"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 18,
+    "snippet": "approximate a residual function F(x) := H(x) −x. The original function thus becomes F(x)+x. Although both forms should be able to asymptot- ically approximate the desired functions (as hypothesized), the ease of learning might be different. This reformulation is motivated by the counterintuitive phenomena about the degradation problem (Fig. 1, left). As we d"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 19,
+    "snippet": "difﬁculties in approximating identity mappings by multiple nonlinear layers. With the residual learning re- formulation, if identity mappings are optimal, the solvers may simply drive the weights of the multiple nonlinear lay- ers toward zero to approach identity mappings. In real cases, it is unlikely that identity mappings are op- timal, but our reformulat"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 20,
+    "snippet": "identity mapping, than to learn the function as a new one. We show by experiments (Fig. 7) that the learned residual functions in general have small responses, suggesting that identity map- pings provide reasonable preconditioning. 3.2. Identity Mapping by Shortcuts We adopt residual learning to every few stacked layers. A building block is shown in Fig. 2. "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 21,
+    "snippet": "The function F(x, {Wi}) represents the residual mapping to be learned. For the example in Fig. 2 that has two layers, F = W2σ(W1x) in which σ denotes 2This hypothesis, however, is still an open question. See [28]. ReLU [29] and the biases are omitted for simplifying no- tations. The operation F + x is performed by a shortcut connection and element-wise addit"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 22,
+    "snippet": "This is not only attractive in practice but also important in our comparisons between plain and residual networks. We can fairly com- pare plain/residual networks that simultaneously have the same number of parameters, depth, width, and computa- tional cost (except for the negligible element-wise addition). The dimensions of x and F must be equal in Eqn.(1)."
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 23,
+    "snippet": "We can also use a square matrix Ws in Eqn.(1). But we will show by experiments that the identity mapping is sufﬁcient for addressing the degradation problem and is economical, and thus Ws is only used when matching dimensions. The form of the residual function F is ﬂexible. Exper- iments in this paper involve a function F that has two or three layers (Fig. 5"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 24,
+    "snippet": "for which we have not observed advantages. We also note that although the above notations are about fully-connected layers for simplicity, they are applicable to convolutional layers. The function F(x, {Wi}) can repre- sent multiple convolutional layers. The element-wise addi- tion is performed on two feature maps, channel by channel. 3.3. Network Architectu"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 25,
+    "snippet": "by the philosophy of VGG nets [41] (Fig. 3, left). The convolutional layers mostly have 3×3 ﬁlters and follow two simple design rules: (i) for the same output feature map size, the layers have the same number of ﬁl- ters; and (ii) if the feature map size is halved, the num- ber of ﬁlters is doubled so as to preserve the time com- plexity per layer. We perfor"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 26,
+    "snippet": "1000-way fully-connected layer with softmax. The total number of weighted layers is 34 in Fig. 3 (middle). It is worth noticing that our model has fewer ﬁlters and lower complexity than VGG nets [41] (Fig. 3, left). Our 34- layer baseline has 3.6 billion FLOPs (multiply-adds), which is only 18% of VGG-19 (19.6 billion FLOPs). 3 7x7 conv, 64, /2 pool, /2 3x3 "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 27,
+    "snippet": "3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 256, /2 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 512, /2 3x3 conv, 512 3x3 conv, 512 3x3 conv, 512 3x3 conv, 512 3x3 conv, 512 avg pool fc 1000 image 3x3 con"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 28,
+    "snippet": "3x3 conv, 128 pool, /2 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 pool, /2 3x3 conv, 512 3x3 conv, 512 3x3 conv, 512 pool, /2 3x3 conv, 512 3x3 conv, 512 3x3 conv, 512 3x3 conv, 512 pool, /2 fc 4096 fc 4096 fc 1000 image output size: 112 output size: 224 output size: 56 output size: 28 output size: 14 output size: 7 output size: 1 VGG-19 34-laye"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 29,
+    "snippet": "3x3 conv, 64 3x3 conv, 64 3x3 conv, 64 3x3 conv, 128, /2 3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 128 3x3 conv, 256, /2 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 256 3x3 conv, 512, /2 3x3 conv, 512 3"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 30,
+    "snippet": "avg pool fc 1000 image 34-layer residual Figure 3. Example network architectures for ImageNet. Left: the VGG-19 model [41] (19.6 billion FLOPs) as a reference. Mid- dle: a plain network with 34 parameter layers (3.6 billion FLOPs). Right: a residual network with 34 parameter layers (3.6 billion FLOPs). The dotted shortcuts increase dimensions. Table 1 shows "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 31,
+    "snippet": "be directly used when the input and output are of the same dimensions (solid line shortcuts in Fig. 3). When the dimensions increase (dotted line shortcuts in Fig. 3), we consider two options: (A) The shortcut still performs identity mapping, with extra zero entries padded for increasing dimensions. This option introduces no extra parameter; (B) The projecti"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 32,
+    "snippet": "3.4. Implementation Our implementation for ImageNet follows the practice in [21, 41]. The image is resized with its shorter side ran- domly sampled in [256, 480] for scale augmentation [41]. A 224×224 crop is randomly sampled from an image or its horizontal ﬂip, with the per-pixel mean subtracted [21]. The standard color augmentation in [21] is used. We adop"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 33,
+    "snippet": "a mini-batch size of 256. The learning rate starts from 0.1 and is divided by 10 when the error plateaus, and the models are trained for up to 60 × 104 iterations. We use a weight decay of 0.0001 and a momentum of 0.9. We do not use dropout [14], following the practice in [16]. In testing, for comparison studies we adopt the standard 10-crop testing [21]. Fo"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 34,
+    "snippet": "such that the shorter side is in {224, 256, 384, 480, 640}). 4. Experiments 4.1. ImageNet Classiﬁcation We evaluate our method on the ImageNet 2012 classiﬁ- cation dataset [36] that consists of 1000 classes. The models are trained on the 1.28 million training images, and evalu- ated on the 50k validation images. We also obtain a ﬁnal result on the 100k test "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 35,
+    "snippet": "is in Fig. 3 (middle). The 18-layer plain net is of a similar form. See Table 1 for de- tailed architectures. The results in Table 2 show that the deeper 34-layer plain net has higher validation error than the shallower 18-layer plain net. To reveal the reasons, in Fig. 4 (left) we com- pare their training/validation errors during the training pro- cedure. W"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 36,
+    "snippet": "max pool, stride 2 \u0014 3×3, 64 3×3, 64 \u0015 ×2 \u0014 3×3, 64 3×3, 64 \u0015 ×3   1×1, 64 3×3, 64 1×1, 256  ×3   1×1, 64 3×3, 64 1×1, 256  ×3   1×1, 64 3×3, 64 1×1, 256  ×3 conv3 x 28×28 \u0014 3×3, 128 3×3, 128 \u0015 ×2 \u0014 3×3, 128 3×3, 128 \u0015 ×4   1×1, 128 3×3, 128 1×1, 512  ×4   1×1, 128 3×3, 128 1×1, 512  ×4   1×1, 128 3×3, 128 1×1, 512  ×8 conv4 x 14×14 \u0014"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 37,
+    "snippet": "128 1×1, 512  ×8 conv4 x 14×14 \u0014 3×3, 256 3×3, 256 \u0015 ×2 \u0014 3×3, 256 3×3, 256 \u0015 ×6   1×1, 256 3×3, 256 1×1, 1024  ×6   1×1, 256 3×3, 256 1×1, 1024  ×23   1×1, 256 3×3, 256 1×1, 1024  ×36 conv5 x 7×7 \u0014 3×3, 512 3×3, 512 \u0015 ×2 \u0014 3×3, 512 3×3, 512 \u0015 ×3   1×1, 512 3×3, 512 1×1, 2048  ×3   1×1, 512 3×3, 512 1×1, 2048  ×3   1×1, 512 3×3, 512 1"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 38,
+    "snippet": " 1×1, 512 3×3, 512 1×1, 2048  ×3 1×1 average pool, 1000-d fc, softmax FLOPs 1.8×109 3.6×109 3.8×109 7.6×109 11.3×109 Table 1. Architectures for ImageNet. Building blocks are shown in brackets (see also Fig. 5), with the numbers of blocks stacked. Down- sampling is performed by conv3 1, conv4 1, and conv5 1 with a stride of 2. 0 10 20 30 40 50 20 30 40 50 "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 39,
+    "snippet": "(%) ResNet-18 ResNet-34 18-layer 34-layer 18-layer 34-layer Figure 4. Training on ImageNet. Thin curves denote training error, and bold curves denote validation error of the center crops. Left: plain networks of 18 and 34 layers. Right: ResNets of 18 and 34 layers. In this plot, the residual networks have no extra parameter compared to their plain counterpar"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 40,
+    "snippet": "4 shows the training procedures. 34-layer plain net has higher training error throughout the whole training procedure, even though the solution space of the 18-layer plain network is a subspace of that of the 34-layer one. We argue that this optimization difﬁculty is unlikely to be caused by vanishing gradients. These plain networks are trained with BN [16],"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 41,
+    "snippet": "34-layer plain net is still able to achieve compet- itive accuracy (Table 3), suggesting that the solver works to some extent. We conjecture that the deep plain nets may have exponentially low convergence rates, which impact the reducing of the training error3. The reason for such opti- mization difﬁculties will be studied in the future. Residual Networks. N"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 42,
+    "snippet": "ﬁlters as in Fig. 3 (right). In the ﬁrst comparison (Table 2 and Fig. 4 right), we use identity mapping for all shortcuts and zero-padding for increasing dimensions (option A). So they have no extra parameter compared to the plain counterparts. We have three major observations from Table 2 and Fig. 4. First, the situation is reversed with residual learn- ing"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 43,
+    "snippet": "This indicates that the degradation problem is well addressed in this setting and we manage to obtain accuracy gains from increased depth. Second, compared to its plain counterpart, the 34-layer 3We have experimented with more training iterations (3×) and still ob- served the degradation problem, suggesting that this problem cannot be feasibly addressed by s"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 44,
+    "snippet": "7.40 ResNet-50 22.85 6.71 ResNet-101 21.75 6.05 ResNet-152 21.43 5.71 Table 3. Error rates (%, 10-crop testing) on ImageNet validation. VGG-16 is based on our test. ResNet-50/101/152 are of option B that only uses projections for increasing dimensions. method top-1 err. top-5 err. VGG [41] (ILSVRC’14) - 8.43† GoogLeNet [44] (ILSVRC’14) - 7.89 VGG [41] (v5) 2"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 45,
+    "snippet": "results on the ImageNet validation set (except † reported on the test set). method top-5 err. (test) VGG [41] (ILSVRC’14) 7.32 GoogLeNet [44] (ILSVRC’14) 6.66 VGG [41] (v5) 6.8 PReLU-net [13] 4.94 BN-inception [16] 4.82 ResNet (ILSVRC’15) 3.57 Table 5. Error rates (%) of ensembles. The top-5 error is on the test set of ImageNet and reported by the test serve"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 46,
+    "snippet": "on extremely deep systems. Last, we also note that the 18-layer plain/residual nets are comparably accurate (Table 2), but the 18-layer ResNet converges faster (Fig. 4 right vs. left). When the net is “not overly deep” (18 layers here), the current SGD solver is still able to ﬁnd good solutions to the plain net. In this case, the ResNet eases the optimizatio"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 47,
+    "snippet": "3x3, 64 relu relu 64-d 256-d Figure 5. A deeper residual function F for ImageNet. Left: a building block (on 56×56 feature maps) as in Fig. 3 for ResNet- 34. Right: a “bottleneck” building block for ResNet-50/101/152. parameter-free, identity shortcuts help with training. Next we investigate projection shortcuts (Eqn.(2)). In Table 3 we compare three options"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 48,
+    "snippet": "shortcuts are identity; and (C) all shortcuts are projections. Table 3 shows that all three options are considerably bet- ter than the plain counterpart. B is slightly better than A. We argue that this is because the zero-padded dimensions in A indeed have no residual learning. C is marginally better than B, and we attribute this to the extra parameters intr"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 49,
+    "snippet": "option C in the rest of this paper, to reduce mem- ory/time complexity and model sizes. Identity shortcuts are particularly important for not increasing the complexity of the bottleneck architectures that are introduced below. Deeper Bottleneck Architectures. Next we describe our deeper nets for ImageNet. Because of concerns on the train- ing time that we ca"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 50,
+    "snippet": "1×1 convolutions, where the 1×1 layers are responsible for reducing and then increasing (restoring) dimensions, leaving the 3×3 layer a bottleneck with smaller input/output dimensions. Fig. 5 shows an example, where both designs have similar time complexity. The parameter-free identity shortcuts are particularly im- portant for the bottleneck architectures. "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 51,
+    "snippet": "efﬁcient models for the bottleneck designs. 50-layer ResNet: We replace each 2-layer block in the 4Deeper non-bottleneck ResNets (e.g., Fig. 5 left) also gain accuracy from increased depth (as shown on CIFAR-10), but are not as economical as the bottleneck ResNets. So the usage of bottleneck designs is mainly due to practical considerations. We further note "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 52,
+    "snippet": "increasing dimensions. This model has 3.8 billion FLOPs. 101-layer and 152-layer ResNets: We construct 101- layer and 152-layer ResNets by using more 3-layer blocks (Table 1). Remarkably, although the depth is signiﬁcantly increased, the 152-layer ResNet (11.3 billion FLOPs) still has lower complexity than VGG-16/19 nets (15.3/19.6 bil- lion FLOPs). The 50/1"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 53,
+    "snippet": "witnessed for all evaluation metrics (Table 3 and 4). Comparisons with State-of-the-art Methods. In Table 4 we compare with the previous best single-model results. Our baseline 34-layer ResNets have achieved very compet- itive accuracy. Our 152-layer ResNet has a single-model top-5 validation error of 4.49%. This single-model result outperforms all previous "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 54,
+    "snippet": "won the 1st place in ILSVRC 2015. 4.2. CIFAR-10 and Analysis We conducted more studies on the CIFAR-10 dataset [20], which consists of 50k training images and 10k test- ing images in 10 classes. We present experiments trained on the training set and evaluated on the test set. Our focus is on the behaviors of extremely deep networks, but not on pushing the st"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 55,
+    "snippet": "the per-pixel mean subtracted. The ﬁrst layer is 3×3 convo- lutions. Then we use a stack of 6n layers with 3×3 convo- lutions on the feature maps of sizes {32, 16, 8} respectively, with 2n layers for each feature map size. The numbers of ﬁlters are {16, 32, 64} respectively. The subsampling is per- formed by convolutions with a stride of 2. The network ends "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 56,
+    "snippet": "map size 32×32 16×16 8×8 # layers 1+2n 2n 2n # ﬁlters 16 32 64 When shortcut connections are used, they are connected to the pairs of 3×3 layers (totally 3n shortcuts). On this dataset we use identity shortcuts in all cases (i.e., option A), method error (%) Maxout [10] 9.38 NIN [25] 8.81 DSN [24] 8.22 # layers # params FitNet [35] 19 2.5M 8.39 Highway [42, "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 57,
+    "snippet": "7.17 ResNet 56 0.85M 6.97 ResNet 110 1.7M 6.43 (6.61±0.16) ResNet 1202 19.4M 7.93 Table 6. Classiﬁcation error on the CIFAR-10 test set. All meth- ods are with data augmentation. For ResNet-110, we run it 5 times and show “best (mean±std)” as in [43]. so our residual models have exactly the same depth, width, and number of parameters as the plain counterpart"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 58,
+    "snippet": "trained with a mini- batch size of 128 on two GPUs. We start with a learning rate of 0.1, divide it by 10 at 32k and 48k iterations, and terminate training at 64k iterations, which is determined on a 45k/5k train/val split. We follow the simple data augmen- tation in [24] for training: 4 pixels are padded on each side, and a 32×32 crop is randomly sampled fr"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 59,
+    "snippet": "n = {3, 5, 7, 9}, leading to 20, 32, 44, and 56-layer networks. Fig. 6 (left) shows the behaviors of the plain nets. The deep plain nets suffer from increased depth, and exhibit higher training error when going deeper. This phenomenon is similar to that on ImageNet (Fig. 4, left) and on MNIST (see [42]), suggesting that such an optimization difﬁculty is a fu"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 60,
+    "snippet": "difﬁculty and demon- strate accuracy gains when the depth increases. We further explore n = 18 that leads to a 110-layer ResNet. In this case, we ﬁnd that the initial learning rate of 0.1 is slightly too large to start converging5. So we use 0.01 to warm up the training until the training error is below 80% (about 400 iterations), and then go back to 0.1 and"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 61,
+    "snippet": "fewer parameters than other deep and thin 5With an initial learning rate of 0.1, it starts converging (<90% error) after several epochs, but still reaches similar accuracy. 7 0 1 2 3 4 5 6 0 5 10 20 iter. (1e4) error (%) plain-20 plain-32 plain-44 plain-56 0 1 2 3 4 5 6 0 5 10 20 iter. (1e4) error (%) ResNet-20 ResNet-32 ResNet-44 ResNet-56 ResNet-110 56-lay"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 62,
+    "snippet": "Dashed lines denote training error, and bold lines denote testing error. Left: plain networks. The error of plain-110 is higher than 60% and not displayed. Middle: ResNets. Right: ResNets with 110 and 1202 layers. 0 20 40 60 80 100 1 2 3 layer index (sorted by magnitude) std plain-20 plain-56 ResNet-20 ResNet-56 ResNet-110 0 20 40 60 80 100 1 2 3 layer index"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 63,
+    "snippet": "3×3 layer, after BN and before nonlinearity. Top: the layers are shown in their original order. Bottom: the responses are ranked in descending order. networks such as FitNet [35] and Highway [42] (Table 6), yet is among the state-of-the-art results (6.43%, Table 6). Analysis of Layer Responses. Fig. 7 shows the standard deviations (std) of the layer response"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 64,
+    "snippet": "that ResNets have generally smaller responses than their plain counterparts. These results support our ba- sic motivation (Sec.3.1) that the residual functions might be generally closer to zero than the non-residual functions. We also notice that the deeper ResNet has smaller magni- tudes of responses, as evidenced by the comparisons among ResNet-20, 56, and"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 65,
+    "snippet": "n = 200 that leads to a 1202-layer network, which is trained as described above. Our method shows no optimization difﬁculty, and this 103-layer network is able to achieve training error <0.1% (Fig. 6, right). Its test error is still fairly good (7.93%, Table 6). But there are still open problems on such aggressively deep models. The testing result of this 12"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 66,
+    "snippet": "73.8 Table 7. Object detection mAP (%) on the PASCAL VOC 2007/2012 test sets using baseline Faster R-CNN. See also Ta- ble 10 and 11 for better results. metric mAP@.5 mAP@[.5, .95] VGG-16 41.5 21.2 ResNet-101 48.4 27.2 Table 8. Object detection mAP (%) on the COCO validation set using baseline Faster R-CNN. See also Table 9 for better results. have similar t"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 67,
+    "snippet": "or dropout [14] is applied to obtain the best results ([10, 25, 24, 35]) on this dataset. In this paper, we use no maxout/dropout and just simply impose regular- ization via deep and thin architectures by design, without distracting from the focus on the difﬁculties of optimiza- tion. But combining with stronger regularization may im- prove results, which we"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 68,
+    "snippet": "tection baseline results on PASCAL VOC 2007 and 2012 [5] and COCO [26]. We adopt Faster R-CNN [32] as the de- tection method. Here we are interested in the improvements of replacing VGG-16 [41] with ResNet-101. The detection implementation (see appendix) of using both models is the same, so the gains can only be attributed to better networks. Most remarkably"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 69,
+    "snippet": "learned representations. Based on deep residual nets, we won the 1st places in several tracks in ILSVRC & COCO 2015 competitions: Im- ageNet detection, ImageNet localization, COCO detection, and COCO segmentation. The details are in the appendix. 8 References [1] Y. Bengio, P. Simard, and P. Frasconi. Learning long-term dependen- cies with gradient descent i"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 70,
+    "snippet": "[4] K. Chatﬁeld, V. Lempitsky, A. Vedaldi, and A. Zisserman. The devil is in the details: an evaluation of recent feature encoding methods. In BMVC, 2011. [5] M. Everingham, L. Van Gool, C. K. Williams, J. Winn, and A. Zis- serman. The Pascal Visual Object Classes (VOC) Challenge. IJCV, pages 303–338, 2010. [6] S. Gidaris and N. Komodakis. Object detection v"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 71,
+    "snippet": "feature hier- archies for accurate object detection and semantic segmentation. In CVPR, 2014. [9] X. Glorot and Y. Bengio. Understanding the difﬁculty of training deep feedforward neural networks. In AISTATS, 2010. [10] I. J. Goodfellow, D. Warde-Farley, M. Mirza, A. Courville, and Y. Bengio. Maxout networks. arXiv:1302.4389, 2013. [11] K. He and J. Sun. Con"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 72,
+    "snippet": "X. Zhang, S. Ren, and J. Sun. Delving deep into rectiﬁers: Surpassing human-level performance on imagenet classiﬁcation. In ICCV, 2015. [14] G. E. Hinton, N. Srivastava, A. Krizhevsky, I. Sutskever, and R. R. Salakhutdinov. Improving neural networks by preventing co- adaptation of feature detectors. arXiv:1207.0580, 2012. [15] S. Hochreiter and J. Schmidhube"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 73,
+    "snippet": "nearest neighbor search. TPAMI, 33, 2011. [18] H. Jegou, F. Perronnin, M. Douze, J. Sanchez, P. Perez, and C. Schmid. Aggregating local image descriptors into compact codes. TPAMI, 2012. [19] Y. Jia, E. Shelhamer, J. Donahue, S. Karayev, J. Long, R. Girshick, S. Guadarrama, and T. Darrell. Caffe: Convolutional architecture for fast feature embedding. arXiv:1"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 74,
+    "snippet": "Y. LeCun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, and L. D. Jackel. Backpropagation applied to hand- written zip code recognition. Neural computation, 1989. [23] Y. LeCun, L. Bottou, G. B. Orr, and K.-R. M¨uller. Efﬁcient backprop. In Neural Networks: Tricks of the Trade, pages 9–50. Springer, 1998. [24] C.-Y. Lee, S. Xie, P. Gallaghe"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 75,
+    "snippet": "J. Hays, P. Perona, D. Ramanan, P. Doll´ar, and C. L. Zitnick. Microsoft COCO: Common objects in context. In ECCV. 2014. [27] J. Long, E. Shelhamer, and T. Darrell. Fully convolutional networks for semantic segmentation. In CVPR, 2015. [28] G. Mont´ufar, R. Pascanu, K. Cho, and Y. Bengio. On the number of linear regions of deep neural networks. In NIPS, 2014"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 76,
+    "snippet": "image categorization. In CVPR, 2007. [31] T. Raiko, H. Valpola, and Y. LeCun. Deep learning made easier by linear transformations in perceptrons. In AISTATS, 2012. [32] S. Ren, K. He, R. Girshick, and J. Sun. Faster R-CNN: Towards real-time object detection with region proposal networks. In NIPS, 2015. [33] S. Ren, K. He, R. Girshick, X. Zhang, and J. Sun. O"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 77,
+    "snippet": "A. Chassang, C. Gatta, and Y. Bengio. Fitnets: Hints for thin deep nets. In ICLR, 2015. [36] O. Russakovsky, J. Deng, H. Su, J. Krause, S. Satheesh, S. Ma, Z. Huang, A. Karpathy, A. Khosla, M. Bernstein, et al. Imagenet large scale visual recognition challenge. arXiv:1409.0575, 2014. [37] A. M. Saxe, J. L. McClelland, and S. Ganguli. Exact solutions to the n"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 78,
+    "snippet": "neural network gradient factors. In Neural Networks: Tricks of the Trade, pages 207–226. Springer, 1998. [40] P. Sermanet, D. Eigen, X. Zhang, M. Mathieu, R. Fergus, and Y. Le- Cun. Overfeat: Integrated recognition, localization and detection using convolutional networks. In ICLR, 2014. [41] K. Simonyan and A. Zisserman. Very deep convolutional networks for "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 79,
+    "snippet": "W. Liu, Y. Jia, P. Sermanet, S. Reed, D. Anguelov, D. Er- han, V. Vanhoucke, and A. Rabinovich. Going deeper with convolu- tions. In CVPR, 2015. [45] R. Szeliski. Fast surface interpolation using hierarchical basis func- tions. TPAMI, 1990. [46] R. Szeliski. Locally adapted hierarchical basis preconditioning. In SIGGRAPH, 2006. [47] T. Vatanen, T. Raiko, H. "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 80,
+    "snippet": "of computer vision algorithms, 2008. [49] W. Venables and B. Ripley. Modern applied statistics with s-plus. 1999. [50] M. D. Zeiler and R. Fergus. Visualizing and understanding convolu- tional neural networks. In ECCV, 2014. 9 A. Object Detection Baselines In this section we introduce our detection method based on the baseline Faster R-CNN [32] system. The m"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 81,
+    "snippet": "VGG-16 used in [32], our ResNet has no hidden fc layers. We adopt the idea of “Networks on Conv fea- ture maps” (NoC) [33] to address this issue. We compute the full-image shared conv feature maps using those lay- ers whose strides on the image are no greater than 16 pixels (i.e., conv1, conv2 x, conv3 x, and conv4 x, totally 91 conv layers in ResNet-101; Ta"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 82,
+    "snippet": "conv feature maps of the same total stride (16 pixels). These layers are shared by a region proposal network (RPN, generating 300 proposals) [32] and a Fast R-CNN detection network [7]. RoI pool- ing [7] is performed before conv5 1. On this RoI-pooled feature, all layers of conv5 x and up are adopted for each region, playing the roles of VGG-16’s fc layers. "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 83,
+    "snippet": "the BN statistics (means and variances) for each layer on the ImageNet training set. Then the BN layers are ﬁxed during ﬁne-tuning for object detection. As such, the BN layers become linear activations with constant offsets and scales, and BN statistics are not updated by ﬁne-tuning. We ﬁx the BN layers mainly for reducing memory consumption in Faster R-CNN "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 84,
+    "snippet": "training (“07+12”). For the PASCAL VOC 2012 test set, we use the 10k trainval+test images in VOC 2007 and 16k trainval images in VOC 2012 for training (“07++12”). The hyper-parameters for train- ing Faster R-CNN are the same as in [32]. Table 7 shows the results. ResNet-101 improves the mAP by >3% over VGG-16. This gain is solely because of the improved fea-"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 85,
+    "snippet": "and the standard COCO metric (mAP @ IoU = .5:.05:.95). We use the 80k images on the train set for train- ing and the 40k images on the val set for evaluation. Our detection system for COCO is similar to that for PASCAL VOC. We train the COCO models with an 8-GPU imple- mentation, and thus the RPN step has a mini-batch size of 8 images (i.e., 1 per GPU) and t"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 86,
+    "snippet": "are both trained for 240k iterations with a learn- ing rate of 0.001 and then for 80k iterations with 0.0001. Table 8 shows the results on the MS COCO validation set. ResNet-101 has a 6% increase of mAP@[.5, .95] over VGG-16, which is a 28% relative improvement, solely con- tributed by the features learned by the better network. Re- markably, the mAP@[.5, .9"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 87,
+    "snippet": "For completeness, we report the improvements made for the competitions. These improvements are based on deep features and thus should beneﬁt from residual learning. MS COCO Box reﬁnement. Our box reﬁnement partially follows the it- erative localization in [6]. In Faster R-CNN, the ﬁnal output is a regressed box that is different from its proposal box. So for"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 88,
+    "snippet": "predictions. Non-maximum suppression (NMS) is applied on the union set of predicted boxes using an IoU threshold of 0.3 [8], followed by box voting [6]. Box re- ﬁnement improves mAP by about 2 points (Table 9). Global context. We combine global context in the Fast R-CNN step. Given the full-image conv feature map, we pool a feature by global Spatial Pyramid "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 89,
+    "snippet": "post-RoI layers to obtain a global context feature. This global feature is con- catenated with the original per-region feature, followed by the sibling classiﬁcation and box regression layers. This new structure is trained end-to-end. Global context im- proves mAP@.5 by about 1 point (Table 9). Multi-scale testing. In the above, all results are obtained by s"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 90,
+    "snippet": "using maxout layers. In our current implementation, we have performed multi-scale testing following [33]; we have not performed multi-scale training because of limited time. In addition, we have per- formed multi-scale testing only for the Fast R-CNN step (but not yet for the RPN step). With a trained model, we compute conv feature maps on an image pyramid, "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 91,
+    "snippet": "baseline Faster R-CNN (VGG-16) 41.5 21.2 baseline Faster R-CNN (ResNet-101) 48.4 27.2 +box reﬁnement 49.9 29.9 +context 51.1 30.0 53.3 32.2 +multi-scale testing 53.8 32.5 55.7 34.9 ensemble 59.0 37.4 Table 9. Object detection improvements on MS COCO using Faster R-CNN and ResNet-101. system net data mAP areo bike bird boat bottle bus car cat chair cow table "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 92,
+    "snippet": "72.6 baseline ResNet-101 07+12 76.4 79.8 80.7 76.2 68.3 55.9 85.1 85.3 89.8 56.7 87.8 69.4 88.3 88.9 80.9 78.4 41.7 78.6 79.8 85.3 72.0 baseline+++ ResNet-101 COCO+07+12 85.6 90.0 89.6 87.8 80.8 76.1 89.9 89.9 89.6 75.5 90.0 80.7 89.6 90.3 89.1 88.7 65.4 88.1 85.6 89.0 86.8 Table 10. Detection results on the PASCAL VOC 2007 test set. The baseline is the Fast"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 93,
+    "snippet": "car cat chair cow table dog horse mbike person plant sheep sofa train tv baseline VGG-16 07++12 70.4 84.9 79.8 74.3 53.9 49.8 77.5 75.9 88.5 45.6 77.1 55.3 86.9 81.7 80.9 79.6 40.1 72.6 60.9 81.2 61.5 baseline ResNet-101 07++12 73.8 86.5 81.6 77.2 58.0 51.0 78.6 76.6 93.2 48.6 80.4 59.0 92.1 85.3 84.8 80.7 48.1 77.3 66.5 84.7 65.6 baseline+++ ResNet-101 COCO"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 94,
+    "snippet": "on the PASCAL VOC 2012 test set (http://host.robots.ox.ac.uk:8080/leaderboard/ displaylb.php?challengeid=11&compid=4). The baseline is the Faster R-CNN system. The system “baseline+++” include box reﬁnement, context, and multi-scale testing in Table 9. We select two adjacent scales from the pyramid following [33]. RoI pooling and subsequent layers are perfor"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 95,
+    "snippet": "set for evaluation. The test- dev set has no publicly available ground truth and the result is reported by the evaluation server. Under this setting, the results are an mAP@.5 of 55.7% and an mAP@[.5, .95] of 34.9% (Table 9). This is our single-model result. Ensemble. In Faster R-CNN, the system is designed to learn region proposals and also object classiﬁer"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 96,
+    "snippet": "of per-region classiﬁers. Table 9 shows our result based on an ensemble of 3 networks. The mAP is 59.0% and 37.4% on the test-dev set. This result won the 1st place in the detection task in COCO 2015. PASCAL VOC We revisit the PASCAL VOC dataset based on the above model. With the single model on the COCO dataset (55.7% mAP@.5 in Table 9), we ﬁne-tune this mo"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 97,
+    "snippet": "val2 test GoogLeNet [44] (ILSVRC’14) - 43.9 our single model (ILSVRC’15) 60.5 58.8 our ensemble (ILSVRC’15) 63.6 62.1 Table 12. Our results (mAP, %) on the ImageNet detection dataset. Our detection system is Faster R-CNN [32] with the improvements in Table 9, using ResNet-101. we achieve 85.6% mAP on PASCAL VOC 2007 (Table 10) and 83.8% on PASCAL VOC 2012 (T"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 98,
+    "snippet": "The accuracy is evaluated by mAP@.5. Our object detection algorithm for ImageNet DET is the same as that for MS COCO in Table 9. The networks are pre- trained on the 1000-class ImageNet classiﬁcation set, and are ﬁne-tuned on the DET data. We split the validation set into two parts (val1/val2) following [8]. We ﬁne-tune the detection models using the DET tra"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 99,
+    "snippet": "on 2015-11-26. 11 LOC method LOC network testing LOC error on GT CLS classiﬁcation network top-5 LOC error on predicted CLS VGG’s [41] VGG-16 1-crop 33.1 [41] RPN ResNet-101 1-crop 13.3 RPN ResNet-101 dense 11.7 RPN ResNet-101 dense ResNet-101 14.4 RPN+RCNN ResNet-101 dense ResNet-101 10.6 RPN+RCNN ensemble dense ensemble 8.9 Table 13. Localization error (%)"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 100,
+    "snippet": "denotes dense (fully convolutional) and multi-scale testing. 58.8% mAP and our ensemble of 3 models has 62.1% mAP on the DET test set (Table 12). This result won the 1st place in the ImageNet detection task in ILSVRC 2015, surpassing the second place by 8.5 points (absolute). C. ImageNet Localization The ImageNet Localization (LOC) task [36] requires to clas"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 101,
+    "snippet": "for predicting bounding boxes based on the predicted classes. We adopt the “per-class re- gression” (PCR) strategy [40, 41], learning a bounding box regressor for each class. We pre-train the networks for Im- ageNet classiﬁcation and then ﬁne-tune them for localiza- tion. We train networks on the provided 1000-class Ima- geNet training set. Our localization "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 102,
+    "snippet": "with two sib- ling 1×1 convolutional layers for binary classiﬁcation (cls) and box regression (reg), as in [32]. The cls and reg layers are both in a per-class from, in contrast to [32]. Speciﬁ- cally, the cls layer has a 1000-d output, and each dimension is binary logistic regression for predicting being or not be- ing an object class; the reg layer has a 1"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 103,
+    "snippet": "position. As in our ImageNet classiﬁcation training (Sec. 3.4), we randomly sample 224×224 crops for data augmentation. We use a mini-batch size of 256 images for ﬁne-tuning. To avoid negative samples being dominate, 8 anchors are ran- domly sampled for each image, where the sampled positive and negative anchors have a ratio of 1:1 [32]. For testing, the net"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 104,
+    "snippet": "re- method top-5 localization err val test OverFeat [40] (ILSVRC’13) 30.0 29.9 GoogLeNet [44] (ILSVRC’14) - 26.7 VGG [41] (ILSVRC’14) 26.9 25.3 ours (ILSVRC’15) 8.9 9.0 Table 14. Comparisons of localization error (%) on the ImageNet dataset with state-of-the-art methods. ports a center-crop error of 33.1% (Table 13) using ground truth classes. Under the same"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 105,
+    "snippet": "has an error of 11.7% using ground truth classes. Using ResNet-101 for predicting classes (4.6% top-5 classiﬁcation error, Table 4), the top-5 localization error is 14.4%. The above results are only based on the proposal network (RPN) in Faster R-CNN [32]. One may use the detection network (Fast R-CNN [7]) in Faster R-CNN to improve the results. But we notic"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 106,
+    "snippet": "result, the image-centric training of Fast R-CNN [7] generates samples of small variations, which may not be desired for stochastic training. Motivated by this, in our current experiment we use the original R- CNN [8] that is RoI-centric, in place of Fast R-CNN. Our R-CNN implementation is as follows. We apply the per-class RPN trained as above on the traini"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 107,
+    "snippet": "as training samples to train an R-CNN classi- ﬁer. The image region is cropped from a proposal, warped to 224×224 pixels, and fed into the classiﬁcation network as in R-CNN [8]. The outputs of this network consist of two sibling fc layers for cls and reg, also in a per-class form. This R-CNN network is ﬁne-tuned on the training set us- ing a mini-batch size "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/resnet.pdf",
+    "name": "resnet.pdf",
+    "chunk": 108,
+    "snippet": "used to update these proposals’ scores and box positions. This method reduces the top-5 localization error to 10.6% (Table 13). This is our single-model result on the validation set. Using an ensemble of networks for both clas- siﬁcation and localization, we achieve a top-5 localization error of 9.0% on the test set. This number signiﬁcantly out- performs th"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 0,
+    "snippet": "Provided proper attribution is provided, Google hereby grants permission to reproduce the tables and figures in this paper solely for use in journalistic or scholarly works. Attention Is All You Need Ashish Vaswani∗ Google Brain avaswani@google.com Noam Shazeer∗ Google Brain noam@google.com Niki Parmar∗ Google Research nikip@google.com Jakob Uszkoreit∗ Googl"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 1,
+    "snippet": "and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 2,
+    "snippet": "2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 3,
+    "snippet": "Transformer models and has been crucially involved in every aspect of this work. Noam proposed scaled dot-product attention, multi-head attention and the parameter-free position representation and became the other person involved in nearly every detail. Niki designed, implemented, tuned and evaluated countless model variants in our original codebase and tens"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 4,
+    "snippet": "massively accelerating our research. †Work performed while at Google Brain. ‡Work performed while at Google Research. 31st Conference on Neural Information Processing Systems (NIPS 2017), Long Beach, CA, USA. arXiv:1706.03762v7 [cs.CL] 2 Aug 2023 1 Introduction Recurrent neural networks, long short-term memory [13] and gated recurrent [7] neural networks in "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 5,
+    "snippet": "and encoder-decoder architectures [38, 24, 15]. Recurrent models typically factor computation along the symbol positions of the input and output sequences. Aligning the positions to steps in computation time, they generate a sequence of hidden states ht, as a function of the previous hidden state ht−1 and the input for position t. This inherently sequential "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 6,
+    "snippet": "computation [32], while also improving model performance in case of the latter. The fundamental constraint of sequential computation, however, remains. Attention mechanisms have become an integral part of compelling sequence modeling and transduc- tion models in various tasks, allowing modeling of dependencies without regard to their distance in the input or"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 7,
+    "snippet": "on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs. 2 Background The goal of reducing sequential computation also forms the foundation of th"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 8,
+    "snippet": "these models, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet. This makes it more difficult to learn dependencies between distant positions [12]. In the Transformer this is reduced to a constant number of operations, "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 9,
+    "snippet": "of a single sequence in order to compute a representation of the sequence. Self-attention has been used successfully in a variety of tasks including reading comprehension, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22]. End-to-end memory networks are based on a recurrent attention mechanis"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 10,
+    "snippet": "representations of its input and output without using sequence- aligned RNNs or convolution. In the following sections, we will describe the Transformer, motivate self-attention and discuss its advantages over models such as [17, 18] and [9]. 3 Model Architecture Most competitive neural sequence transduction models have an encoder-decoder structure [5, 2, 35"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 11,
+    "snippet": "one element at a time. At each step the model is auto-regressive [10], consuming the previously generated symbols as additional input when generating the next. 2 Figure 1: The Transformer - model architecture. The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 12,
+    "snippet": "is a multi-head self-attention mechanism, and the second is a simple, position- wise fully connected feed-forward network. We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]. That is, the output of each sub-layer is LayerNorm(x + Sublayer(x)), where Sublayer(x) is the function implemented by the sub-la"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 13,
+    "snippet": "6 identical layers. In addition to the two sub-layers in each encoder layer, the decoder inserts a third sub-layer, which performs multi-head attention over the output of the encoder stack. Similar to the encoder, we employ residual connections around each of the sub-layers, followed by layer normalization. We also modify the self-attention sub-layer in the "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 14,
+    "snippet": "the known outputs at positions less than i. 3.2 Attention An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum 3 Scaled Dot-Product Attention Multi-Head Attention Figure 2: (left) Scaled Dot-Product Attention. (r"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 15,
+    "snippet": "the corresponding key. 3.2.1 Scaled Dot-Product Attention We call our particular attention \"Scaled Dot-Product Attention\" (Figure 2). The input consists of queries and keys of dimension dk, and values of dimension dv. We compute the dot products of the query with all keys, divide each by √dk, and apply a softmax function to obtain the weights on the values. "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 16,
+    "snippet": "V . We compute the matrix of outputs as: Attention(Q, K, V ) = softmax(QKT √dk )V (1) The two most commonly used attention functions are additive attention [2], and dot-product (multi- plicative) attention. Dot-product attention is identical to our algorithm, except for the scaling factor of 1 √dk . Additive attention computes the compatibility function usin"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 17,
+    "snippet": "optimized matrix multiplication code. While for small values of dk the two mechanisms perform similarly, additive attention outperforms dot product attention without scaling for larger values of dk [3]. We suspect that for large values of dk, the dot products grow large in magnitude, pushing the softmax function into regions where it has extremely small grad"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 18,
+    "snippet": "to linearly project the queries, keys and values h times with different, learned linear projections to dk, dk and dv dimensions, respectively. On each of these projected versions of queries, keys and values we then perform the attention function in parallel, yielding dv-dimensional 4To illustrate why the dot products get large, assume that the components of "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 19,
+    "snippet": "are concatenated and once again projected, resulting in the final values, as depicted in Figure 2. Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this. MultiHead(Q, K, V ) = Concat(head1, ..., headh)W O where headi = Attent"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 20,
+    "snippet": "work we employ h = 8 parallel attention layers, or heads. For each of these we use dk = dv = dmodel/h = 64. Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full dimensionality. 3.2.3 Applications of Attention in our Model The Transformer uses multi-head attention in three different ways"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 21,
+    "snippet": "every position in the decoder to attend over all positions in the input sequence. This mimics the typical encoder-decoder attention mechanisms in sequence-to-sequence models such as [38, 2, 9]. • The encoder contains self-attention layers. In a self-attention layer all of the keys, values and queries come from the same place, in this case, the output of the "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 22,
+    "snippet": "in the decoder to attend to all positions in the decoder up to and including that position. We need to prevent leftward information flow in the decoder to preserve the auto-regressive property. We implement this inside of scaled dot-product attention by masking out (setting to −∞) all values in the input of the softmax which correspond to illegal connections"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 23,
+    "snippet": "each position separately and identically. This consists of two linear transformations with a ReLU activation in between. FFN(x) = max(0, xW1 + b1)W2 + b2 (2) While the linear transformations are the same across different positions, they use different parameters from layer to layer. Another way of describing this is as two convolutions with kernel size 1. The"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 24,
+    "snippet": "convert the input tokens and output tokens to vectors of dimension dmodel. We also use the usual learned linear transfor- mation and softmax function to convert the decoder output to predicted next-token probabilities. In our model, we share the same weight matrix between the two embedding layers and the pre-softmax linear transformation, similar to [30]. In"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 25,
+    "snippet": "the representation dimension, k is the kernel size of convolutions and r the size of the neighborhood in restricted self-attention. Layer Type Complexity per Layer Sequential Maximum Path Length Operations Self-Attention O(n2 · d) O(1) O(1) Recurrent O(n · d2) O(n) O(n) Convolutional O(k · n · d2) O(1) O(logk(n)) Self-Attention (restricted) O(r · n · d) O(1)"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 26,
+    "snippet": "about the relative or absolute position of the tokens in the sequence. To this end, we add \"positional encodings\" to the input embeddings at the bottoms of the encoder and decoder stacks. The positional encodings have the same dimension dmodel as the embeddings, so that the two can be summed. There are many choices of positional encodings, learned and fixed "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 27,
+    "snippet": "is, each dimension of the positional encoding corresponds to a sinusoid. The wavelengths form a geometric progression from 2π to 10000 · 2π. We chose this function because we hypothesized it would allow the model to easily learn to attend by relative positions, since for any fixed offset k, PEpos+k can be represented as a linear function of PEpos. We also ex"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 28,
+    "snippet": "it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training. 4 Why Self-Attention In this section we compare various aspects of self-attention layers to the recurrent and convolu- tional layers commonly used for mapping one variable-length sequence of symbol representations (x1, ..., xn) to another sequence of e"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 29,
+    "snippet": "complexity per layer. Another is the amount of computation that can be parallelized, as measured by the minimum number of sequential operations required. The third is the path length between long-range dependencies in the network. Learning long-range dependencies is a key challenge in many sequence transduction tasks. One key factor affecting the ability to "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 30,
+    "snippet": "it is to learn long-range dependencies [12]. Hence we also compare the maximum path length between any two input and output positions in networks composed of the different layer types. As noted in Table 1, a self-attention layer connects all positions with a constant number of sequentially executed operations, whereas a recurrent layer requires O(n) sequenti"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 31,
+    "snippet": "representations used by state-of-the-art models in machine translations, such as word-piece [38] and byte-pair [31] representations. To improve computational performance for tasks involving very long sequences, self-attention could be restricted to considering only a neighborhood of size r in the input sequence centered around the respective output position."
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 32,
+    "snippet": "a stack of O(n/k) convolutional layers in the case of contiguous kernels, or O(logk(n)) in the case of dilated convolutions [18], increasing the length of the longest paths between any two positions in the network. Convolutional layers are generally more expensive than recurrent layers, by a factor of k. Separable convolutions [6], however, decrease the comp"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 33,
+    "snippet": "point-wise feed-forward layer, the approach we take in our model. As side benefit, self-attention could yield more interpretable models. We inspect attention distributions from our models and present and discuss examples in the appendix. Not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related t"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 34,
+    "snippet": "million sentence pairs. Sentences were encoded using byte-pair encoding [3], which has a shared source- target vocabulary of about 37000 tokens. For English-French, we used the significantly larger WMT 2014 English-French dataset consisting of 36M sentences and split tokens into a 32000 word-piece vocabulary [38]. Sentence pairs were batched together by appr"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 35,
+    "snippet": "base models using the hyperparameters described throughout the paper, each training step took about 0.4 seconds. We trained the base models for a total of 100,000 steps or 12 hours. For our big models,(described on the bottom line of table 3), step time was 1.0 seconds. The big models were trained for 300,000 steps (3.5 days). 5.3 Optimizer We used the Adam "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 36,
+    "snippet": "= d−0.5 model · min(step_num−0.5, step_num · warmup_steps−1.5) (3) This corresponds to increasing the learning rate linearly for the first warmup_steps training steps, and decreasing it thereafter proportionally to the inverse square root of the step number. We used warmup_steps = 4000. 5.4 Regularization We employ three types of regularization during traini"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 37,
+    "snippet": "23.75 Deep-Att + PosUnk [39] 39.2 1.0 · 1020 GNMT + RL [38] 24.6 39.92 2.3 · 1019 1.4 · 1020 ConvS2S [9] 25.16 40.46 9.6 · 1018 1.5 · 1020 MoE [32] 26.03 40.56 2.0 · 1019 1.2 · 1020 Deep-Att + PosUnk Ensemble [39] 40.4 8.0 · 1020 GNMT + RL Ensemble [38] 26.30 41.16 1.8 · 1020 1.1 · 1021 ConvS2S Ensemble [9] 26.36 41.29 7.7 · 1019 1.2 · 1021 Transformer (base"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 38,
+    "snippet": "Dropout We apply dropout [33] to the output of each sub-layer, before it is added to the sub-layer input and normalized. In addition, we apply dropout to the sums of the embeddings and the positional encodings in both the encoder and decoder stacks. For the base model, we use a rate of Pdrop = 0.1. Label Smoothing During training, we employed label smoothing"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 39,
+    "snippet": "Translation On the WMT 2014 English-to-German translation task, the big transformer model (Transformer (big) in Table 2) outperforms the best previously reported models (including ensembles) by more than 2.0 BLEU, establishing a new state-of-the-art BLEU score of 28.4. The configuration of this model is listed in the bottom line of Table 3. Training took 3.5"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 40,
+    "snippet": "task, our big model achieves a BLEU score of 41.0, outperforming all of the previously published single models, at less than 1/4 the training cost of the previous state-of-the-art model. The Transformer (big) model trained for English-to-French used dropout rate Pdrop = 0.1, instead of 0.3. For the base models, we used a single model obtained by averaging th"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 41,
+    "snippet": "penalty α = 0.6 [38]. These hyperparameters were chosen after experimentation on the development set. We set the maximum output length during inference to input length + 50, but terminate early when possible [38]. Table 2 summarizes our results and compares our translation quality and training costs to other model architectures from the literature. We estima"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 42,
+    "snippet": "6.2 Model Variations To evaluate the importance of different components of the Transformer, we varied our base model in different ways, measuring the change in performance on English-to-German translation on the 5We used values of 2.8, 3.7, 6.0 and 9.5 TFLOPS for K80, K40, M40 and P100, respectively. 8 Table 3: Variations on the Transformer architecture. Unl"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 43,
+    "snippet": "to per-word perplexities. N dmodel dff h dk dv Pdrop ϵls train PPL BLEU params steps (dev) (dev) ×106 base 6 512 2048 8 64 64 0.1 0.1 100K 4.92 25.8 65 (A) 1 512 512 5.29 24.9 4 128 128 5.00 25.5 16 32 32 4.91 25.8 32 16 16 5.01 25.4 (B) 16 5.16 25.1 58 32 5.01 25.4 60 (C) 2 6.11 23.7 36 4 5.19 25.3 50 8 4.88 25.5 80 256 32 32 5.75 24.5 28 1024 128 128 4.66 "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 44,
+    "snippet": "53 4096 4.75 26.2 90 (D) 0.0 5.77 24.6 0.2 4.95 25.5 0.0 4.67 25.3 0.2 5.47 25.7 (E) positional embedding instead of sinusoids 4.92 25.7 big 6 1024 4096 16 0.3 300K 4.33 26.4 213 development set, newstest2013. We used beam search as described in the previous section, but no checkpoint averaging. We present these results in Table 3. In Table 3 rows (A), we va"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 45,
+    "snippet": "While single-head attention is 0.9 BLEU worse than the best setting, quality also drops off with too many heads. In Table 3 rows (B), we observe that reducing the attention key size dk hurts model quality. This suggests that determining compatibility is not easy and that a more sophisticated compatibility function than dot product may be beneficial. We furth"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 46,
+    "snippet": "learned positional embeddings [9], and observe nearly identical results to the base model. 6.3 English Constituency Parsing To evaluate if the Transformer can generalize to other tasks we performed experiments on English constituency parsing. This task presents specific challenges: the output is subject to strong structural constraints and is significantly l"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 47,
+    "snippet": "[25], about 40K training sentences. We also trained it in a semi-supervised setting, using the larger high-confidence and BerkleyParser corpora from with approximately 17M sentences [37]. We used a vocabulary of 16K tokens for the WSJ only setting and a vocabulary of 32K tokens for the semi-supervised setting. We performed only a small number of experiments "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 48,
+    "snippet": "we 9 Table 4: The Transformer generalizes well to English constituency parsing (Results are on Section 23 of WSJ) Parser Training WSJ 23 F1 Vinyals & Kaiser el al. (2014) [37] WSJ only, discriminative 88.3 Petrov et al. (2006) [29] WSJ only, discriminative 90.4 Zhu et al. (2013) [40] WSJ only, discriminative 90.4 Dyer et al. (2016) [8] WSJ only, discriminati"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 49,
+    "snippet": "Vinyals & Kaiser el al. (2014) [37] semi-supervised 92.1 Transformer (4 layers) semi-supervised 92.7 Luong et al. (2015) [23] multi-task 93.0 Dyer et al. (2016) [8] generative 93.3 increased the maximum output length to input length + 300. We used a beam size of 21 and α = 0.3 for both WSJ only and the semi-supervised setting. Our results in Table 4 show tha"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 50,
+    "snippet": "Neural Network Grammar [8]. In contrast to RNN sequence-to-sequence models [37], the Transformer outperforms the Berkeley- Parser [29] even when training only on the WSJ training set of 40K sentences. 7 Conclusion In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 51,
+    "snippet": "we achieve a new state of the art. In the former task our best model outperforms even all previously reported ensembles. We are excited about the future of attention-based models and plan to apply them to other tasks. We plan to extend the Transformer to problems involving input and output modalities other than text and to investigate local, restricted atten"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 52,
+    "snippet": "and evaluate our models is available at https://github.com/ tensorflow/tensor2tensor. Acknowledgements We are grateful to Nal Kalchbrenner and Stephan Gouws for their fruitful comments, corrections and inspiration. References [1] Jimmy Lei Ba, Jamie Ryan Kiros, and Geoffrey E Hinton. Layer normalization. arXiv preprint arXiv:1607.06450, 2016. [2] Dzmitry Bah"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 53,
+    "snippet": "Dong, and Mirella Lapata. Long short-term memory-networks for machine reading. arXiv preprint arXiv:1601.06733, 2016. 10 [5] Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Fethi Bougares, Holger Schwenk, and Yoshua Bengio. Learning phrase representations using rnn encoder-decoder for statistical machine translation. CoRR, abs/1406.1078, 2014. [6] Fran"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 54,
+    "snippet": "Smith. Recurrent neural network grammars. In Proc. of NAACL, 2016. [9] Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin. Convolu- tional sequence to sequence learning. arXiv preprint arXiv:1705.03122v2, 2017. [10] Alex Graves. Generating sequences with recurrent neural networks. arXiv preprint arXiv:1308.0850, 2013. [11] Kaiming"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 55,
+    "snippet": "in recurrent nets: the difficulty of learning long-term dependencies, 2001. [13] Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural computation, 9(8):1735–1780, 1997. [14] Zhongqiang Huang and Mary Harper. Self-training PCFG grammars with latent annotations across languages. In Proceedings of the 2009 Conference on Empirical Methods in Na"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 56,
+    "snippet": "in Neural Information Processing Systems, (NIPS), 2016. [17] Łukasz Kaiser and Ilya Sutskever. Neural GPUs learn algorithms. In International Conference on Learning Representations (ICLR), 2016. [18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Ko- ray Kavukcuoglu. Neural machine translation in linear time. arXiv pre"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 57,
+    "snippet": "Kuchaiev and Boris Ginsburg. Factorization tricks for LSTM networks. arXiv preprint arXiv:1703.10722, 2017. [22] Zhouhan Lin, Minwei Feng, Cicero Nogueira dos Santos, Mo Yu, Bing Xiang, Bowen Zhou, and Yoshua Bengio. A structured self-attentive sentence embedding. arXiv preprint arXiv:1703.03130, 2017. [23] Minh-Thang Luong, Quoc V. Le, Ilya Sutskever, Oriol"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 58,
+    "snippet": "Marcinkiewicz, and Beatrice Santorini. Building a large annotated corpus of english: The penn treebank. Computational linguistics, 19(2):313–330, 1993. [26] David McClosky, Eugene Charniak, and Mark Johnson. Effective self-training for parsing. In Proceedings of the Human Language Technology Conference of the NAACL, Main Conference, pages 152–159. ACL, June "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 59,
+    "snippet": "Slav Petrov, Leon Barrett, Romain Thibaux, and Dan Klein. Learning accurate, compact, and interpretable tree annotation. In Proceedings of the 21st International Conference on Computational Linguistics and 44th Annual Meeting of the ACL, pages 433–440. ACL, July 2006. [30] Ofir Press and Lior Wolf. Using the output embedding to improve language models. arXiv"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 60,
+    "snippet": "and Jeff Dean. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. arXiv preprint arXiv:1701.06538, 2017. [33] Nitish Srivastava, Geoffrey E Hinton, Alex Krizhevsky, Ilya Sutskever, and Ruslan Salakhutdi- nov. Dropout: a simple way to prevent neural networks from overfitting. Journal of Machine Learning Research, 15(1):1929–1958,"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 61,
+    "snippet": "Oriol Vinyals, and Quoc VV Le. Sequence to sequence learning with neural networks. In Advances in Neural Information Processing Systems, pages 3104–3112, 2014. [36] Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, and Zbigniew Wojna. Rethinking the inception architecture for computer vision. CoRR, abs/1512.00567, 2015. [37] Vinyals & Kais"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 62,
+    "snippet": "al. Google’s neural machine translation system: Bridging the gap between human and machine translation. arXiv preprint arXiv:1609.08144, 2016. [39] Jie Zhou, Ying Cao, Xuguang Wang, Peng Li, and Wei Xu. Deep recurrent models with fast-forward connections for neural machine translation. CoRR, abs/1606.04199, 2016. [40] Muhua Zhu, Yue Zhang, Wenliang Chen, Min"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 63,
+    "snippet": "majority of American governments have passed new laws since 2009 making the registration or voting process more difficult . <EOS> <pad> <pad> <pad> <pad> <pad> <pad> It is in this spirit that a majority of American governments have passed new laws since 2009 making the registration or voting process more difficult . <EOS> <pad> <pad> <pad> <pad> <pad> <pad> "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 64,
+    "snippet": "the verb ‘making’, completing the phrase ‘making...more difficult’. Attentions here shown only for the word ‘making’. Different colors represent different heads. Best viewed in color. 13 The Law will never be perfect , but its application should be just - this is what we are missing , in my opinion . <EOS> <pad> The Law will never be perfect , but its applic"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 65,
+    "snippet": "should be just - this is what we are missing , in my opinion . <EOS> <pad> The Law will never be perfect , but its application should be just - this is what we are missing , in my opinion . <EOS> <pad> Figure 4: Two attention heads, also in layer 5 of 6, apparently involved in anaphora resolution. Top: Full attentions for head 5. Bottom: Isolated attentions "
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 66,
+    "snippet": "14 The Law will never be perfect , but its application should be just - this is what we are missing , in my opinion . <EOS> <pad> The Law will never be perfect , but its application should be just - this is what we are missing , in my opinion . <EOS> <pad> The Law will never be perfect , but its application should be just - this is what we are missing , in m"
+  },
+  {
+    "file": "/data/qianlixin/lesson/mutilmodal/Experiment2/check.12/papers/transformer.pdf",
+    "name": "transformer.pdf",
+    "chunk": 67,
+    "snippet": "its application should be just - this is what we are missing , in my opinion . <EOS> <pad> Figure 5: Many of the attention heads exhibit behaviour that seems related to the structure of the sentence. We give two such examples above, from two different heads from the encoder self-attention at layer 5 of 6. The heads clearly learned to perform different tasks."
+  }
+]

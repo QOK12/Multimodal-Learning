@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.assistant_index/
+test_data/
+
+db/
+demo_db/
+library/

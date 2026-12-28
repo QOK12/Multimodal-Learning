@@ -1,0 +1,3530 @@
+[
+  {
+    "filename": "n02490219_6536.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "predicted": "marmoset",
+    "alternative": "marmoset",
+    "original_score": 0.0745408684015274,
+    "margin": 0.28048068284988403
+  },
+  {
+    "filename": "n01753488_6703.JPEG",
+    "annotation_cls": "Newfoundland, Newfoundland dog",
+    "predicted": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "alternative": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "original_score": 0.07614129781723022,
+    "margin": 0.2748519778251648
+  },
+  {
+    "filename": "n01818515_8964.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "predicted": "macaw",
+    "alternative": "macaw",
+    "original_score": 0.06194720417261124,
+    "margin": 0.25833365321159363
+  },
+  {
+    "filename": "n07880968_6174.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "burrito",
+    "alternative": "burrito",
+    "original_score": 0.07793964445590973,
+    "margin": 0.2557937502861023
+  },
+  {
+    "filename": "n01796340_20055.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "ptarmigan",
+    "alternative": "ptarmigan",
+    "original_score": 0.11229929327964783,
+    "margin": 0.24226140975952148
+  },
+  {
+    "filename": "n07754684_33567.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "predicted": "jackfruit, jak, jack",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.10311539471149445,
+    "margin": 0.2271711379289627
+  },
+  {
+    "filename": "n03763968_12741.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "military uniform",
+    "alternative": "military uniform",
+    "original_score": 0.08240682631731033,
+    "margin": 0.22006607055664062
+  },
+  {
+    "filename": "n01498041_7801.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "stingray",
+    "alternative": "stingray",
+    "original_score": 0.12090703099966049,
+    "margin": 0.21697422862052917
+  },
+  {
+    "filename": "n02112137_18078.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "chow, chow chow",
+    "alternative": "chow, chow chow",
+    "original_score": 0.12473438680171967,
+    "margin": 0.21295614540576935
+  },
+  {
+    "filename": "n03444034_8415.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "go-kart",
+    "alternative": "go-kart",
+    "original_score": 0.09498292952775955,
+    "margin": 0.21129295229911804
+  },
+  {
+    "filename": "n01753488_7741.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "alternative": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "original_score": 0.15041252970695496,
+    "margin": 0.20768511295318604
+  },
+  {
+    "filename": "n02105641_12123.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "predicted": "Old English sheepdog, bobtail",
+    "alternative": "Old English sheepdog, bobtail",
+    "original_score": 0.09380965679883957,
+    "margin": 0.19509923458099365
+  },
+  {
+    "filename": "n02497673_3518.JPEG",
+    "annotation_cls": "Blenheim spaniel",
+    "predicted": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "alternative": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "original_score": 0.11000170558691025,
+    "margin": 0.19248917698860168
+  },
+  {
+    "filename": "n01843383_6585.JPEG",
+    "annotation_cls": "ptarmigan",
+    "predicted": "toucan",
+    "alternative": "toucan",
+    "original_score": 0.1409902423620224,
+    "margin": 0.19167782366275787
+  },
+  {
+    "filename": "n03208938_5977.JPEG",
+    "annotation_cls": "castle",
+    "predicted": "disk brake, disc brake",
+    "alternative": "disk brake, disc brake",
+    "original_score": 0.1348317265510559,
+    "margin": 0.19048255681991577
+  },
+  {
+    "filename": "n01773157_1520.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "black and gold garden spider, Argiope aurantia",
+    "alternative": "black and gold garden spider, Argiope aurantia",
+    "original_score": 0.14862096309661865,
+    "margin": 0.1892794370651245
+  },
+  {
+    "filename": "n02397096_923.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "warthog",
+    "alternative": "warthog",
+    "original_score": 0.08580685406923294,
+    "margin": 0.18906837701797485
+  },
+  {
+    "filename": "n04596742_11751.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "predicted": "wok",
+    "alternative": "wok",
+    "original_score": 0.13256540894508362,
+    "margin": 0.1861484944820404
+  },
+  {
+    "filename": "n03095699_26813.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "predicted": "container ship, containership, container vessel",
+    "alternative": "container ship, containership, container vessel",
+    "original_score": 0.13235650956630707,
+    "margin": 0.18507899343967438
+  },
+  {
+    "filename": "n03854065_64701.JPEG",
+    "annotation_cls": "wok",
+    "predicted": "organ, pipe organ",
+    "alternative": "organ, pipe organ",
+    "original_score": 0.16220200061798096,
+    "margin": 0.18193817138671875
+  },
+  {
+    "filename": "n07754684_18594.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "jackfruit, jak, jack",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.12334148585796356,
+    "margin": 0.18184925615787506
+  },
+  {
+    "filename": "n04200800_13215.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "shoe shop, shoe-shop, shoe store",
+    "alternative": "shoe shop, shoe-shop, shoe store",
+    "original_score": 0.08775193989276886,
+    "margin": 0.17838521301746368
+  },
+  {
+    "filename": "n02965783_3501.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "predicted": "car mirror",
+    "alternative": "car mirror",
+    "original_score": 0.14017492532730103,
+    "margin": 0.17776867747306824
+  },
+  {
+    "filename": "n04398044_6461.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "predicted": "teapot",
+    "alternative": "teapot",
+    "original_score": 0.11984627693891525,
+    "margin": 0.17749720811843872
+  },
+  {
+    "filename": "n02328150_15419.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "predicted": "Angora, Angora rabbit",
+    "alternative": "Angora, Angora rabbit",
+    "original_score": 0.14347635209560394,
+    "margin": 0.17685283720493317
+  },
+  {
+    "filename": "n02951358_11450.JPEG",
+    "annotation_cls": "marmoset",
+    "predicted": "canoe",
+    "alternative": "canoe",
+    "original_score": 0.12891283631324768,
+    "margin": 0.17664828896522522
+  },
+  {
+    "filename": "n04372370_15845.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "predicted": "switch, electric switch, electrical switch",
+    "alternative": "switch, electric switch, electrical switch",
+    "original_score": 0.11260397732257843,
+    "margin": 0.17092959582805634
+  },
+  {
+    "filename": "n02111277_6971.JPEG",
+    "annotation_cls": "organ, pipe organ",
+    "predicted": "Newfoundland, Newfoundland dog",
+    "alternative": "Newfoundland, Newfoundland dog",
+    "original_score": 0.15114709734916687,
+    "margin": 0.16939380764961243
+  },
+  {
+    "filename": "n03633091_5578.JPEG",
+    "annotation_cls": "Angora, Angora rabbit",
+    "predicted": "ladle",
+    "alternative": "ladle",
+    "original_score": 0.13942086696624756,
+    "margin": 0.16729775071144104
+  },
+  {
+    "filename": "n04548362_37677.JPEG",
+    "annotation_cls": "bolete",
+    "predicted": "wallet, billfold, notecase, pocketbook",
+    "alternative": "wallet, billfold, notecase, pocketbook",
+    "original_score": 0.1691950559616089,
+    "margin": 0.16530737280845642
+  },
+  {
+    "filename": "n04141076_42138.JPEG",
+    "annotation_cls": "Blenheim spaniel",
+    "predicted": "sax, saxophone",
+    "alternative": "sax, saxophone",
+    "original_score": 0.12969540059566498,
+    "margin": 0.16475503146648407
+  },
+  {
+    "filename": "n02167151_11226.JPEG",
+    "annotation_cls": "barn",
+    "predicted": "ground beetle, carabid beetle",
+    "alternative": "ground beetle, carabid beetle",
+    "original_score": 0.16572214663028717,
+    "margin": 0.16132549941539764
+  },
+  {
+    "filename": "n07753275_1559.JPEG",
+    "annotation_cls": "swing",
+    "predicted": "pineapple, ananas",
+    "alternative": "pineapple, ananas",
+    "original_score": 0.16450287401676178,
+    "margin": 0.1604093760251999
+  },
+  {
+    "filename": "n03218198_598.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "dogsled, dog sled, dog sleigh",
+    "alternative": "dogsled, dog sled, dog sleigh",
+    "original_score": 0.1528744101524353,
+    "margin": 0.15854477882385254
+  },
+  {
+    "filename": "n04493381_7677.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "tub, vat",
+    "alternative": "tub, vat",
+    "original_score": 0.12661433219909668,
+    "margin": 0.15825200080871582
+  },
+  {
+    "filename": "n07584110_7415.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "consomme",
+    "alternative": "consomme",
+    "original_score": 0.15029996633529663,
+    "margin": 0.15702015161514282
+  },
+  {
+    "filename": "n04371774_5827.JPEG",
+    "annotation_cls": "English springer, English springer spaniel",
+    "predicted": "swing",
+    "alternative": "swing",
+    "original_score": 0.12211959064006805,
+    "margin": 0.15639092028141022
+  },
+  {
+    "filename": "n03930630_19004.JPEG",
+    "annotation_cls": "Old English sheepdog, bobtail",
+    "predicted": "pickup, pickup truck",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.1468338817358017,
+    "margin": 0.1553851217031479
+  },
+  {
+    "filename": "n04505470_1694.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "typewriter keyboard",
+    "alternative": "typewriter keyboard",
+    "original_score": 0.13903963565826416,
+    "margin": 0.15352976322174072
+  },
+  {
+    "filename": "n02486261_7715.JPEG",
+    "annotation_cls": "parachute, chute",
+    "predicted": "patas, hussar monkey, Erythrocebus patas",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.18705560266971588,
+    "margin": 0.15182872116565704
+  },
+  {
+    "filename": "n07584110_3022.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "consomme",
+    "alternative": "consomme",
+    "original_score": 0.15605191886425018,
+    "margin": 0.1510801464319229
+  },
+  {
+    "filename": "n01774384_3946.JPEG",
+    "annotation_cls": "scale, weighing machine",
+    "predicted": "black widow, Latrodectus mactans",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.1928127110004425,
+    "margin": 0.15092796087265015
+  },
+  {
+    "filename": "n02106030_7554.JPEG",
+    "annotation_cls": "stingray",
+    "predicted": "collie",
+    "alternative": "collie",
+    "original_score": 0.15849635004997253,
+    "margin": 0.14341750741004944
+  },
+  {
+    "filename": "n04344873_14045.JPEG",
+    "annotation_cls": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "predicted": "studio couch, day bed",
+    "alternative": "studio couch, day bed",
+    "original_score": 0.13173210620880127,
+    "margin": 0.14170080423355103
+  },
+  {
+    "filename": "n03444034_5021.JPEG",
+    "annotation_cls": "stingray",
+    "predicted": "go-kart",
+    "alternative": "go-kart",
+    "original_score": 0.14124256372451782,
+    "margin": 0.14141133427619934
+  },
+  {
+    "filename": "n04141076_42764.JPEG",
+    "annotation_cls": "ptarmigan",
+    "predicted": "sax, saxophone",
+    "alternative": "sax, saxophone",
+    "original_score": 0.16678816080093384,
+    "margin": 0.13105705380439758
+  },
+  {
+    "filename": "n03759954_18744.JPEG",
+    "annotation_cls": "English springer, English springer spaniel",
+    "predicted": "microphone, mike",
+    "alternative": "microphone, mike",
+    "original_score": 0.10769887268543243,
+    "margin": 0.13063420355319977
+  },
+  {
+    "filename": "n03325584_10680.JPEG",
+    "annotation_cls": "ptarmigan",
+    "predicted": "feather boa, boa",
+    "alternative": "feather boa, boa",
+    "original_score": 0.14873425662517548,
+    "margin": 0.11802850663661957
+  },
+  {
+    "filename": "n04201297_5915.JPEG",
+    "annotation_cls": "amphibian, amphibious vehicle",
+    "predicted": "shoji",
+    "alternative": "shoji",
+    "original_score": 0.1896325945854187,
+    "margin": 0.10880082845687866
+  },
+  {
+    "filename": "n04201297_759.JPEG",
+    "annotation_cls": "warthog",
+    "predicted": "kimono",
+    "alternative": "kimono",
+    "original_score": 0.1835629642009735,
+    "margin": 0.0979485809803009
+  },
+  {
+    "filename": "n03534580_4591.JPEG",
+    "annotation_cls": "hoopskirt, crinoline",
+    "predicted": "military uniform",
+    "alternative": "military uniform",
+    "original_score": 0.18398110568523407,
+    "margin": 0.03953082859516144
+  },
+  {
+    "filename": "n04344873_13901.JPEG",
+    "annotation_cls": "studio couch, day bed",
+    "predicted": "television, television system",
+    "alternative": "television, television system",
+    "original_score": 0.2188200056552887,
+    "margin": 0.023074552416801453
+  },
+  {
+    "filename": "n01753488_6630.JPEG",
+    "annotation_cls": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "predicted": "European fire salamander, Salamandra salamandra",
+    "alternative": "European fire salamander, Salamandra salamandra",
+    "original_score": 0.2858837842941284,
+    "margin": 0.021917641162872314
+  },
+  {
+    "filename": "n02999410_9961.JPEG",
+    "annotation_cls": "chain",
+    "predicted": "sax, saxophone",
+    "alternative": "sax, saxophone",
+    "original_score": 0.24811017513275146,
+    "margin": 0.017655760049819946
+  },
+  {
+    "filename": "n02951358_3898.JPEG",
+    "annotation_cls": "canoe",
+    "predicted": "amphibian, amphibious vehicle",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.22995007038116455,
+    "margin": 0.016519024968147278
+  },
+  {
+    "filename": "n02102040_5712.JPEG",
+    "annotation_cls": "English springer, English springer spaniel",
+    "predicted": "Blenheim spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.323485791683197,
+    "margin": 0.015068262815475464
+  },
+  {
+    "filename": "n04596742_5488.JPEG",
+    "annotation_cls": "wok",
+    "predicted": "ladle",
+    "alternative": "ladle",
+    "original_score": 0.3055841624736786,
+    "margin": 0.01350829005241394
+  },
+  {
+    "filename": "n02965783_3194.JPEG",
+    "annotation_cls": "car mirror",
+    "predicted": "cliff, drop, drop-off",
+    "alternative": "cliff, drop, drop-off",
+    "original_score": 0.25422292947769165,
+    "margin": 0.008867263793945312
+  },
+  {
+    "filename": "n04548362_42215.JPEG",
+    "annotation_cls": "wallet, billfold, notecase, pocketbook",
+    "predicted": "military uniform",
+    "alternative": "military uniform",
+    "original_score": 0.2932363748550415,
+    "margin": 0.008133232593536377
+  },
+  {
+    "filename": "n02102040_4272.JPEG",
+    "annotation_cls": "English springer, English springer spaniel",
+    "predicted": "Blenheim spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.3571770191192627,
+    "margin": 0.007140517234802246
+  },
+  {
+    "filename": "n09246464_76807.JPEG",
+    "annotation_cls": "cliff, drop, drop-off",
+    "predicted": "daisy",
+    "alternative": "daisy",
+    "original_score": 0.2538885176181793,
+    "margin": 0.00703766942024231
+  },
+  {
+    "filename": "n02408429_3378.JPEG",
+    "annotation_cls": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "predicted": "warthog",
+    "alternative": "warthog",
+    "original_score": 0.29117289185523987,
+    "margin": 0.006311565637588501
+  },
+  {
+    "filename": "n07753275_3305.JPEG",
+    "annotation_cls": "pineapple, ananas",
+    "predicted": "jackfruit, jak, jack",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.27436357736587524,
+    "margin": 0.00439685583114624
+  },
+  {
+    "filename": "n04372370_41096.JPEG",
+    "annotation_cls": "switch, electric switch, electrical switch",
+    "predicted": "vending machine",
+    "alternative": "vending machine",
+    "original_score": 0.28791937232017517,
+    "margin": 0.003623276948928833
+  },
+  {
+    "filename": "n01734418_12191.JPEG",
+    "annotation_cls": "king snake, kingsnake",
+    "predicted": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "alternative": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "original_score": 0.28630530834198,
+    "margin": 0.001479029655456543
+  },
+  {
+    "filename": "n02111277_1439.JPEG",
+    "annotation_cls": "Newfoundland, Newfoundland dog",
+    "predicted": "Blenheim spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.2754088044166565,
+    "margin": 0.0013375580310821533
+  },
+  {
+    "filename": "n02490219_4848.JPEG",
+    "annotation_cls": "marmoset",
+    "predicted": "marmoset",
+    "alternative": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "original_score": 0.306173712015152,
+    "margin": -0.0020969808101654053
+  },
+  {
+    "filename": "n03832673_11730.JPEG",
+    "annotation_cls": "notebook, notebook computer",
+    "predicted": "notebook, notebook computer",
+    "alternative": "iPod",
+    "original_score": 0.267257422208786,
+    "margin": -0.0021299421787261963
+  },
+  {
+    "filename": "n04548362_69884.JPEG",
+    "annotation_cls": "wallet, billfold, notecase, pocketbook",
+    "predicted": "wallet, billfold, notecase, pocketbook",
+    "alternative": "car mirror",
+    "original_score": 0.25409045815467834,
+    "margin": -0.004269853234291077
+  },
+  {
+    "filename": "n03325584_2038.JPEG",
+    "annotation_cls": "feather boa, boa",
+    "predicted": "feather boa, boa",
+    "alternative": "collie",
+    "original_score": 0.2789362668991089,
+    "margin": -0.004688531160354614
+  },
+  {
+    "filename": "n02086646_6490.JPEG",
+    "annotation_cls": "Blenheim spaniel",
+    "predicted": "Blenheim spaniel",
+    "alternative": "clumber, clumber spaniel",
+    "original_score": 0.2916492521762848,
+    "margin": -0.004926770925521851
+  },
+  {
+    "filename": "n02951358_15113.JPEG",
+    "annotation_cls": "canoe",
+    "predicted": "canoe",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.2944883108139038,
+    "margin": -0.005645781755447388
+  },
+  {
+    "filename": "n03759954_16847.JPEG",
+    "annotation_cls": "microphone, mike",
+    "predicted": "microphone, mike",
+    "alternative": "notebook, notebook computer",
+    "original_score": 0.27654051780700684,
+    "margin": -0.006505101919174194
+  },
+  {
+    "filename": "n03942813_9530.JPEG",
+    "annotation_cls": "ping-pong ball",
+    "predicted": "ping-pong ball",
+    "alternative": "volleyball",
+    "original_score": 0.284127414226532,
+    "margin": -0.0072335004806518555
+  },
+  {
+    "filename": "n03376595_4568.JPEG",
+    "annotation_cls": "folding chair",
+    "predicted": "folding chair",
+    "alternative": "crate",
+    "original_score": 0.26986804604530334,
+    "margin": -0.008474379777908325
+  },
+  {
+    "filename": "n04118538_618.JPEG",
+    "annotation_cls": "rugby ball",
+    "predicted": "rugby ball",
+    "alternative": "volleyball",
+    "original_score": 0.23393115401268005,
+    "margin": -0.008995532989501953
+  },
+  {
+    "filename": "n04201297_9434.JPEG",
+    "annotation_cls": "shoji",
+    "predicted": "shoji",
+    "alternative": "kimono",
+    "original_score": 0.28560733795166016,
+    "margin": -0.00967225432395935
+  },
+  {
+    "filename": "n03832673_14061.JPEG",
+    "annotation_cls": "notebook, notebook computer",
+    "predicted": "notebook, notebook computer",
+    "alternative": "iPod",
+    "original_score": 0.2500750720500946,
+    "margin": -0.009847447276115417
+  },
+  {
+    "filename": "n02490219_381.JPEG",
+    "annotation_cls": "marmoset",
+    "predicted": "marmoset",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.36084306240081787,
+    "margin": -0.010040134191513062
+  },
+  {
+    "filename": "n03376595_497.JPEG",
+    "annotation_cls": "folding chair",
+    "predicted": "folding chair",
+    "alternative": "crate",
+    "original_score": 0.26345404982566833,
+    "margin": -0.010083585977554321
+  },
+  {
+    "filename": "n02101556_531.JPEG",
+    "annotation_cls": "clumber, clumber spaniel",
+    "predicted": "clumber, clumber spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.3609529733657837,
+    "margin": -0.011502176523208618
+  },
+  {
+    "filename": "n02483708_3545.JPEG",
+    "annotation_cls": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "predicted": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.2824573516845703,
+    "margin": -0.012398183345794678
+  },
+  {
+    "filename": "n02808304_3533.JPEG",
+    "annotation_cls": "bath towel",
+    "predicted": "bath towel",
+    "alternative": "diaper, nappy, napkin",
+    "original_score": 0.28971582651138306,
+    "margin": -0.012677103281021118
+  },
+  {
+    "filename": "n03938244_12176.JPEG",
+    "annotation_cls": "pillow",
+    "predicted": "pillow",
+    "alternative": "studio couch, day bed",
+    "original_score": 0.2861253023147583,
+    "margin": -0.013308733701705933
+  },
+  {
+    "filename": "n02091244_117.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "Ibizan hound, Ibizan Podenco",
+    "alternative": "clumber, clumber spaniel",
+    "original_score": 0.2762641906738281,
+    "margin": -0.014018714427947998
+  },
+  {
+    "filename": "n03633091_9084.JPEG",
+    "annotation_cls": "ladle",
+    "predicted": "ladle",
+    "alternative": "consomme",
+    "original_score": 0.28266292810440063,
+    "margin": -0.015216320753097534
+  },
+  {
+    "filename": "n02085620_7979.JPEG",
+    "annotation_cls": "Chihuahua",
+    "predicted": "Chihuahua",
+    "alternative": "Ibizan hound, Ibizan Podenco",
+    "original_score": 0.3186399042606354,
+    "margin": -0.0153445303440094
+  },
+  {
+    "filename": "n03930630_19655.JPEG",
+    "annotation_cls": "pickup, pickup truck",
+    "predicted": "pickup, pickup truck",
+    "alternative": "go-kart",
+    "original_score": 0.27904510498046875,
+    "margin": -0.01687532663345337
+  },
+  {
+    "filename": "n01629819_2630.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "predicted": "European fire salamander, Salamandra salamandra",
+    "alternative": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "original_score": 0.303952157497406,
+    "margin": -0.017055869102478027
+  },
+  {
+    "filename": "n04485082_31116.JPEG",
+    "annotation_cls": "tripod",
+    "predicted": "tripod",
+    "alternative": "ptarmigan",
+    "original_score": 0.261928915977478,
+    "margin": -0.017224997282028198
+  },
+  {
+    "filename": "n03216828_7601.JPEG",
+    "annotation_cls": "dock, dockage, docking facility",
+    "predicted": "dock, dockage, docking facility",
+    "alternative": "canoe",
+    "original_score": 0.27010586857795715,
+    "margin": -0.017637670040130615
+  },
+  {
+    "filename": "n01945685_8511.JPEG",
+    "annotation_cls": "slug",
+    "predicted": "slug",
+    "alternative": "Chihuahua",
+    "original_score": 0.28379419445991516,
+    "margin": -0.017965465784072876
+  },
+  {
+    "filename": "n02102040_8139.JPEG",
+    "annotation_cls": "English springer, English springer spaniel",
+    "predicted": "English springer, English springer spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.32942259311676025,
+    "margin": -0.01911693811416626
+  },
+  {
+    "filename": "n03534580_5556.JPEG",
+    "annotation_cls": "hoopskirt, crinoline",
+    "predicted": "hoopskirt, crinoline",
+    "alternative": "daisy",
+    "original_score": 0.26119324564933777,
+    "margin": -0.02045881748199463
+  },
+  {
+    "filename": "n04505470_7945.JPEG",
+    "annotation_cls": "typewriter keyboard",
+    "predicted": "typewriter keyboard",
+    "alternative": "notebook, notebook computer",
+    "original_score": 0.31547439098358154,
+    "margin": -0.02050378918647766
+  },
+  {
+    "filename": "n03633091_14821.JPEG",
+    "annotation_cls": "ladle",
+    "predicted": "ladle",
+    "alternative": "tripod",
+    "original_score": 0.28284740447998047,
+    "margin": -0.020520567893981934
+  },
+  {
+    "filename": "n02486261_3664.JPEG",
+    "annotation_cls": "patas, hussar monkey, Erythrocebus patas",
+    "predicted": "patas, hussar monkey, Erythrocebus patas",
+    "alternative": "marmoset",
+    "original_score": 0.3227735757827759,
+    "margin": -0.02054804563522339
+  },
+  {
+    "filename": "n07753275_63030.JPEG",
+    "annotation_cls": "pineapple, ananas",
+    "predicted": "pineapple, ananas",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.30739626288414,
+    "margin": -0.020560085773468018
+  },
+  {
+    "filename": "n04371774_7861.JPEG",
+    "annotation_cls": "swing",
+    "predicted": "swing",
+    "alternative": "folding chair",
+    "original_score": 0.29999983310699463,
+    "margin": -0.0207098126411438
+  },
+  {
+    "filename": "n13054560_6633.JPEG",
+    "annotation_cls": "bolete",
+    "predicted": "bolete",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.29529428482055664,
+    "margin": -0.020799189805984497
+  },
+  {
+    "filename": "n02091244_2271.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "Ibizan hound, Ibizan Podenco",
+    "alternative": "Chihuahua",
+    "original_score": 0.2945079207420349,
+    "margin": -0.02164936065673828
+  },
+  {
+    "filename": "n03759954_23028.JPEG",
+    "annotation_cls": "microphone, mike",
+    "predicted": "microphone, mike",
+    "alternative": "breastplate, aegis, egis",
+    "original_score": 0.296090692281723,
+    "margin": -0.022661328315734863
+  },
+  {
+    "filename": "n02105641_11611.JPEG",
+    "annotation_cls": "Old English sheepdog, bobtail",
+    "predicted": "Old English sheepdog, bobtail",
+    "alternative": "Angora, Angora rabbit",
+    "original_score": 0.3172770142555237,
+    "margin": -0.023093074560165405
+  },
+  {
+    "filename": "n03832673_11856.JPEG",
+    "annotation_cls": "notebook, notebook computer",
+    "predicted": "notebook, notebook computer",
+    "alternative": "iPod",
+    "original_score": 0.28183120489120483,
+    "margin": -0.023145854473114014
+  },
+  {
+    "filename": "n02111277_6119.JPEG",
+    "annotation_cls": "Newfoundland, Newfoundland dog",
+    "predicted": "Newfoundland, Newfoundland dog",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.3202802538871765,
+    "margin": -0.023469984531402588
+  },
+  {
+    "filename": "n03127925_757.JPEG",
+    "annotation_cls": "crate",
+    "predicted": "crate",
+    "alternative": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "original_score": 0.2714160680770874,
+    "margin": -0.023503750562667847
+  },
+  {
+    "filename": "n02895154_30966.JPEG",
+    "annotation_cls": "breastplate, aegis, egis",
+    "predicted": "breastplate, aegis, egis",
+    "alternative": "military uniform",
+    "original_score": 0.31072843074798584,
+    "margin": -0.02372533082962036
+  },
+  {
+    "filename": "n07584110_5985.JPEG",
+    "annotation_cls": "consomme",
+    "predicted": "consomme",
+    "alternative": "head cabbage",
+    "original_score": 0.2722386121749878,
+    "margin": -0.02406570315361023
+  },
+  {
+    "filename": "n02704792_13298.JPEG",
+    "annotation_cls": "amphibian, amphibious vehicle",
+    "predicted": "amphibian, amphibious vehicle",
+    "alternative": "dock, dockage, docking facility",
+    "original_score": 0.2631860375404358,
+    "margin": -0.024294734001159668
+  },
+  {
+    "filename": "n04596742_13600.JPEG",
+    "annotation_cls": "wok",
+    "predicted": "wok",
+    "alternative": "head cabbage",
+    "original_score": 0.3130570650100708,
+    "margin": -0.024296045303344727
+  },
+  {
+    "filename": "n03763968_629.JPEG",
+    "annotation_cls": "military uniform",
+    "predicted": "military uniform",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.2632671594619751,
+    "margin": -0.024330243468284607
+  },
+  {
+    "filename": "n02101556_15844.JPEG",
+    "annotation_cls": "clumber, clumber spaniel",
+    "predicted": "clumber, clumber spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.3198567032814026,
+    "margin": -0.024564296007156372
+  },
+  {
+    "filename": "n02951358_32375.JPEG",
+    "annotation_cls": "canoe",
+    "predicted": "canoe",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.24461963772773743,
+    "margin": -0.024674654006958008
+  },
+  {
+    "filename": "n01955084_11585.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "predicted": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "alternative": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "original_score": 0.29128360748291016,
+    "margin": -0.025770246982574463
+  },
+  {
+    "filename": "n04201297_3560.JPEG",
+    "annotation_cls": "shoji",
+    "predicted": "shoji",
+    "alternative": "kimono",
+    "original_score": 0.3069894015789032,
+    "margin": -0.025848686695098877
+  },
+  {
+    "filename": "n02708093_3151.JPEG",
+    "annotation_cls": "analog clock",
+    "predicted": "analog clock",
+    "alternative": "scale, weighing machine",
+    "original_score": 0.2934522032737732,
+    "margin": -0.02597472071647644
+  },
+  {
+    "filename": "n02486261_20666.JPEG",
+    "annotation_cls": "patas, hussar monkey, Erythrocebus patas",
+    "predicted": "patas, hussar monkey, Erythrocebus patas",
+    "alternative": "marmoset",
+    "original_score": 0.312687486410141,
+    "margin": -0.02742120623588562
+  },
+  {
+    "filename": "n03759954_19661.JPEG",
+    "annotation_cls": "microphone, mike",
+    "predicted": "microphone, mike",
+    "alternative": "chain",
+    "original_score": 0.26307472586631775,
+    "margin": -0.027449563145637512
+  },
+  {
+    "filename": "n04505470_313.JPEG",
+    "annotation_cls": "typewriter keyboard",
+    "predicted": "typewriter keyboard",
+    "alternative": "notebook, notebook computer",
+    "original_score": 0.3182656168937683,
+    "margin": -0.027459144592285156
+  },
+  {
+    "filename": "n04493381_19969.JPEG",
+    "annotation_cls": "tub, vat",
+    "predicted": "tub, vat",
+    "alternative": "bath towel",
+    "original_score": 0.2664523422718048,
+    "margin": -0.02856653928756714
+  },
+  {
+    "filename": "n03759954_818.JPEG",
+    "annotation_cls": "microphone, mike",
+    "predicted": "microphone, mike",
+    "alternative": "tripod",
+    "original_score": 0.27696099877357483,
+    "margin": -0.029173046350479126
+  },
+  {
+    "filename": "n02106030_1783.JPEG",
+    "annotation_cls": "collie",
+    "predicted": "collie",
+    "alternative": "Old English sheepdog, bobtail",
+    "original_score": 0.3213907480239868,
+    "margin": -0.02927619218826294
+  },
+  {
+    "filename": "n04200800_22507.JPEG",
+    "annotation_cls": "shoe shop, shoe-shop, shoe store",
+    "predicted": "shoe shop, shoe-shop, shoe store",
+    "alternative": "car mirror",
+    "original_score": 0.2761231064796448,
+    "margin": -0.029317229986190796
+  },
+  {
+    "filename": "n02106030_9165.JPEG",
+    "annotation_cls": "collie",
+    "predicted": "collie",
+    "alternative": "Old English sheepdog, bobtail",
+    "original_score": 0.32805582880973816,
+    "margin": -0.02970901131629944
+  },
+  {
+    "filename": "n02086646_4169.JPEG",
+    "annotation_cls": "Blenheim spaniel",
+    "predicted": "Blenheim spaniel",
+    "alternative": "English springer, English springer spaniel",
+    "original_score": 0.3169645369052887,
+    "margin": -0.0297258198261261
+  },
+  {
+    "filename": "n02483708_2221.JPEG",
+    "annotation_cls": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "predicted": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.36667340993881226,
+    "margin": -0.029943853616714478
+  },
+  {
+    "filename": "n04548362_6997.JPEG",
+    "annotation_cls": "wallet, billfold, notecase, pocketbook",
+    "predicted": "wallet, billfold, notecase, pocketbook",
+    "alternative": "pillow",
+    "original_score": 0.29694071412086487,
+    "margin": -0.02996489405632019
+  },
+  {
+    "filename": "n04201297_9594.JPEG",
+    "annotation_cls": "shoji",
+    "predicted": "shoji",
+    "alternative": "teapot",
+    "original_score": 0.2830880880355835,
+    "margin": -0.030540764331817627
+  },
+  {
+    "filename": "n02483708_6976.JPEG",
+    "annotation_cls": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "predicted": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.32308828830718994,
+    "margin": -0.03074347972869873
+  },
+  {
+    "filename": "n03763968_9718.JPEG",
+    "annotation_cls": "military uniform",
+    "predicted": "military uniform",
+    "alternative": "tripod",
+    "original_score": 0.28796201944351196,
+    "margin": -0.030978798866271973
+  },
+  {
+    "filename": "n03127925_20713.JPEG",
+    "annotation_cls": "crate",
+    "predicted": "crate",
+    "alternative": "studio couch, day bed",
+    "original_score": 0.2862376570701599,
+    "margin": -0.031021714210510254
+  },
+  {
+    "filename": "n01734418_2946.JPEG",
+    "annotation_cls": "king snake, kingsnake",
+    "predicted": "king snake, kingsnake",
+    "alternative": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "original_score": 0.32119837403297424,
+    "margin": -0.031204193830490112
+  },
+  {
+    "filename": "n02106030_9372.JPEG",
+    "annotation_cls": "collie",
+    "predicted": "collie",
+    "alternative": "English springer, English springer spaniel",
+    "original_score": 0.3359154164791107,
+    "margin": -0.031228333711624146
+  },
+  {
+    "filename": "n01843383_8639.JPEG",
+    "annotation_cls": "toucan",
+    "predicted": "toucan",
+    "alternative": "macaw",
+    "original_score": 0.34944742918014526,
+    "margin": -0.03169772028923035
+  },
+  {
+    "filename": "n02101556_11444.JPEG",
+    "annotation_cls": "clumber, clumber spaniel",
+    "predicted": "clumber, clumber spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.3323824405670166,
+    "margin": -0.03262126445770264
+  },
+  {
+    "filename": "n03938244_372.JPEG",
+    "annotation_cls": "pillow",
+    "predicted": "pillow",
+    "alternative": "studio couch, day bed",
+    "original_score": 0.3004450798034668,
+    "margin": -0.03303399682044983
+  },
+  {
+    "filename": "n03216828_16893.JPEG",
+    "annotation_cls": "dock, dockage, docking facility",
+    "predicted": "dock, dockage, docking facility",
+    "alternative": "canoe",
+    "original_score": 0.29994502663612366,
+    "margin": -0.033536821603775024
+  },
+  {
+    "filename": "n04179913_12125.JPEG",
+    "annotation_cls": "sewing machine",
+    "predicted": "sewing machine",
+    "alternative": "go-kart",
+    "original_score": 0.31655603647232056,
+    "margin": -0.03363656997680664
+  },
+  {
+    "filename": "n04485082_20828.JPEG",
+    "annotation_cls": "tripod",
+    "predicted": "tripod",
+    "alternative": "ptarmigan",
+    "original_score": 0.28005483746528625,
+    "margin": -0.03366918861865997
+  },
+  {
+    "filename": "n04493381_5986.JPEG",
+    "annotation_cls": "tub, vat",
+    "predicted": "tub, vat",
+    "alternative": "diaper, nappy, napkin",
+    "original_score": 0.284136027097702,
+    "margin": -0.03493613004684448
+  },
+  {
+    "filename": "n03188531_9084.JPEG",
+    "annotation_cls": "diaper, nappy, napkin",
+    "predicted": "diaper, nappy, napkin",
+    "alternative": "bath towel",
+    "original_score": 0.2847349941730499,
+    "margin": -0.0351070910692215
+  },
+  {
+    "filename": "n03188531_18399.JPEG",
+    "annotation_cls": "diaper, nappy, napkin",
+    "predicted": "diaper, nappy, napkin",
+    "alternative": "bath towel",
+    "original_score": 0.2900574803352356,
+    "margin": -0.03547024726867676
+  },
+  {
+    "filename": "n01843383_2903.JPEG",
+    "annotation_cls": "toucan",
+    "predicted": "toucan",
+    "alternative": "jacamar",
+    "original_score": 0.3004811704158783,
+    "margin": -0.03547361493110657
+  },
+  {
+    "filename": "n03942813_15787.JPEG",
+    "annotation_cls": "ping-pong ball",
+    "predicted": "ping-pong ball",
+    "alternative": "volleyball",
+    "original_score": 0.3217793107032776,
+    "margin": -0.035590946674346924
+  },
+  {
+    "filename": "n03127925_2525.JPEG",
+    "annotation_cls": "crate",
+    "predicted": "crate",
+    "alternative": "apiary, bee house",
+    "original_score": 0.29896265268325806,
+    "margin": -0.03579223155975342
+  },
+  {
+    "filename": "n02167151_4390.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "predicted": "ground beetle, carabid beetle",
+    "alternative": "harvestman, daddy longlegs, Phalangium opilio",
+    "original_score": 0.3081958591938019,
+    "margin": -0.03610876202583313
+  },
+  {
+    "filename": "n04372370_10621.JPEG",
+    "annotation_cls": "switch, electric switch, electrical switch",
+    "predicted": "switch, electric switch, electrical switch",
+    "alternative": "iPod",
+    "original_score": 0.3056332767009735,
+    "margin": -0.03611615300178528
+  },
+  {
+    "filename": "n01729977_7800.JPEG",
+    "annotation_cls": "green snake, grass snake",
+    "predicted": "green snake, grass snake",
+    "alternative": "king snake, kingsnake",
+    "original_score": 0.34276774525642395,
+    "margin": -0.03618738055229187
+  },
+  {
+    "filename": "n02980441_7724.JPEG",
+    "annotation_cls": "castle",
+    "predicted": "castle",
+    "alternative": "cliff, drop, drop-off",
+    "original_score": 0.29794275760650635,
+    "margin": -0.03636080026626587
+  },
+  {
+    "filename": "n04344873_701.JPEG",
+    "annotation_cls": "studio couch, day bed",
+    "predicted": "studio couch, day bed",
+    "alternative": "pillow",
+    "original_score": 0.3012576103210449,
+    "margin": -0.03638225793838501
+  },
+  {
+    "filename": "n02793495_4736.JPEG",
+    "annotation_cls": "barn",
+    "predicted": "barn",
+    "alternative": "apiary, bee house",
+    "original_score": 0.29318344593048096,
+    "margin": -0.036524295806884766
+  },
+  {
+    "filename": "n02101556_1390.JPEG",
+    "annotation_cls": "clumber, clumber spaniel",
+    "predicted": "clumber, clumber spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.358245313167572,
+    "margin": -0.03658324480056763
+  },
+  {
+    "filename": "n03188531_22473.JPEG",
+    "annotation_cls": "diaper, nappy, napkin",
+    "predicted": "diaper, nappy, napkin",
+    "alternative": "bath towel",
+    "original_score": 0.31305068731307983,
+    "margin": -0.03662380576133728
+  },
+  {
+    "filename": "n01770081_15357.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "predicted": "harvestman, daddy longlegs, Phalangium opilio",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.33113229274749756,
+    "margin": -0.03709658980369568
+  },
+  {
+    "filename": "n04404412_29897.JPEG",
+    "annotation_cls": "television, television system",
+    "predicted": "television, television system",
+    "alternative": "ground beetle, carabid beetle",
+    "original_score": 0.24373182654380798,
+    "margin": -0.037342339754104614
+  },
+  {
+    "filename": "n01843383_1959.JPEG",
+    "annotation_cls": "toucan",
+    "predicted": "toucan",
+    "alternative": "macaw",
+    "original_score": 0.3440137207508087,
+    "margin": -0.0374300479888916
+  },
+  {
+    "filename": "n02497673_6224.JPEG",
+    "annotation_cls": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "predicted": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.3238615393638611,
+    "margin": -0.03755086660385132
+  },
+  {
+    "filename": "n03938244_25615.JPEG",
+    "annotation_cls": "pillow",
+    "predicted": "pillow",
+    "alternative": "studio couch, day bed",
+    "original_score": 0.28935468196868896,
+    "margin": -0.03765922784805298
+  },
+  {
+    "filename": "n03534580_8403.JPEG",
+    "annotation_cls": "hoopskirt, crinoline",
+    "predicted": "hoopskirt, crinoline",
+    "alternative": "sewing machine",
+    "original_score": 0.2761824429035187,
+    "margin": -0.03766009211540222
+  },
+  {
+    "filename": "n02105641_10644.JPEG",
+    "annotation_cls": "Old English sheepdog, bobtail",
+    "predicted": "Old English sheepdog, bobtail",
+    "alternative": "clumber, clumber spaniel",
+    "original_score": 0.3115869164466858,
+    "margin": -0.03796309232711792
+  },
+  {
+    "filename": "n04404412_6448.JPEG",
+    "annotation_cls": "television, television system",
+    "predicted": "television, television system",
+    "alternative": "microphone, mike",
+    "original_score": 0.26142850518226624,
+    "margin": -0.03899064660072327
+  },
+  {
+    "filename": "n01955084_6733.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "predicted": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "alternative": "slug",
+    "original_score": 0.31290262937545776,
+    "margin": -0.039256542921066284
+  },
+  {
+    "filename": "n02999410_53544.JPEG",
+    "annotation_cls": "chain",
+    "predicted": "chain",
+    "alternative": "daisy",
+    "original_score": 0.26205387711524963,
+    "margin": -0.039370208978652954
+  },
+  {
+    "filename": "n02486261_2607.JPEG",
+    "annotation_cls": "patas, hussar monkey, Erythrocebus patas",
+    "predicted": "patas, hussar monkey, Erythrocebus patas",
+    "alternative": "marmoset",
+    "original_score": 0.33752405643463135,
+    "margin": -0.03981858491897583
+  },
+  {
+    "filename": "n09246464_50201.JPEG",
+    "annotation_cls": "cliff, drop, drop-off",
+    "predicted": "cliff, drop, drop-off",
+    "alternative": "castle",
+    "original_score": 0.2823609709739685,
+    "margin": -0.03998950123786926
+  },
+  {
+    "filename": "n01818515_262.JPEG",
+    "annotation_cls": "macaw",
+    "predicted": "macaw",
+    "alternative": "toucan",
+    "original_score": 0.3161308169364929,
+    "margin": -0.04016515612602234
+  },
+  {
+    "filename": "n02490219_4531.JPEG",
+    "annotation_cls": "marmoset",
+    "predicted": "marmoset",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.3497512936592102,
+    "margin": -0.040487468242645264
+  },
+  {
+    "filename": "n04485082_19607.JPEG",
+    "annotation_cls": "tripod",
+    "predicted": "tripod",
+    "alternative": "cliff, drop, drop-off",
+    "original_score": 0.3018176555633545,
+    "margin": -0.04054373502731323
+  },
+  {
+    "filename": "n04141076_42088.JPEG",
+    "annotation_cls": "sax, saxophone",
+    "predicted": "sax, saxophone",
+    "alternative": "organ, pipe organ",
+    "original_score": 0.2986636757850647,
+    "margin": -0.0405842661857605
+  },
+  {
+    "filename": "n03942813_34.JPEG",
+    "annotation_cls": "ping-pong ball",
+    "predicted": "ping-pong ball",
+    "alternative": "volleyball",
+    "original_score": 0.278328001499176,
+    "margin": -0.04060736298561096
+  },
+  {
+    "filename": "n02708093_7044.JPEG",
+    "annotation_cls": "analog clock",
+    "predicted": "analog clock",
+    "alternative": "scale, weighing machine",
+    "original_score": 0.2877623438835144,
+    "margin": -0.04071637988090515
+  },
+  {
+    "filename": "n02328150_3514.JPEG",
+    "annotation_cls": "Angora, Angora rabbit",
+    "predicted": "Angora, Angora rabbit",
+    "alternative": "daisy",
+    "original_score": 0.2962079346179962,
+    "margin": -0.04080235958099365
+  },
+  {
+    "filename": "n02101556_5563.JPEG",
+    "annotation_cls": "clumber, clumber spaniel",
+    "predicted": "clumber, clumber spaniel",
+    "alternative": "Blenheim spaniel",
+    "original_score": 0.34896790981292725,
+    "margin": -0.0410577654838562
+  },
+  {
+    "filename": "n01773157_7526.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "black and gold garden spider, Argiope aurantia",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.31811290979385376,
+    "margin": -0.04126492142677307
+  },
+  {
+    "filename": "n02397096_7121.JPEG",
+    "annotation_cls": "warthog",
+    "predicted": "warthog",
+    "alternative": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "original_score": 0.31684309244155884,
+    "margin": -0.041435062885284424
+  },
+  {
+    "filename": "n04596742_2670.JPEG",
+    "annotation_cls": "wok",
+    "predicted": "wok",
+    "alternative": "ladle",
+    "original_score": 0.26311638951301575,
+    "margin": -0.041813284158706665
+  },
+  {
+    "filename": "n07584110_10851.JPEG",
+    "annotation_cls": "consomme",
+    "predicted": "consomme",
+    "alternative": "tub, vat",
+    "original_score": 0.29524296522140503,
+    "margin": -0.04225802421569824
+  },
+  {
+    "filename": "n02727426_6766.JPEG",
+    "annotation_cls": "apiary, bee house",
+    "predicted": "apiary, bee house",
+    "alternative": "bath towel",
+    "original_score": 0.2731771767139435,
+    "margin": -0.04271215200424194
+  },
+  {
+    "filename": "n02408429_3020.JPEG",
+    "annotation_cls": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "predicted": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "alternative": "warthog",
+    "original_score": 0.3392960727214813,
+    "margin": -0.043254196643829346
+  },
+  {
+    "filename": "n04372370_27423.JPEG",
+    "annotation_cls": "switch, electric switch, electrical switch",
+    "predicted": "switch, electric switch, electrical switch",
+    "alternative": "television, television system",
+    "original_score": 0.3187684118747711,
+    "margin": -0.04371073842048645
+  },
+  {
+    "filename": "n03920288_1350.JPEG",
+    "annotation_cls": "Petri dish",
+    "predicted": "Petri dish",
+    "alternative": "face powder",
+    "original_score": 0.30658507347106934,
+    "margin": -0.044655412435531616
+  },
+  {
+    "filename": "n04398044_17317.JPEG",
+    "annotation_cls": "teapot",
+    "predicted": "teapot",
+    "alternative": "face powder",
+    "original_score": 0.30552607774734497,
+    "margin": -0.045401930809020996
+  },
+  {
+    "filename": "n03930630_14663.JPEG",
+    "annotation_cls": "pickup, pickup truck",
+    "predicted": "pickup, pickup truck",
+    "alternative": "school bus",
+    "original_score": 0.29924410581588745,
+    "margin": -0.045612990856170654
+  },
+  {
+    "filename": "n07871810_10061.JPEG",
+    "annotation_cls": "meat loaf, meatloaf",
+    "predicted": "meat loaf, meatloaf",
+    "alternative": "burrito",
+    "original_score": 0.3089144825935364,
+    "margin": -0.04572376608848572
+  },
+  {
+    "filename": "n03888257_5293.JPEG",
+    "annotation_cls": "parachute, chute",
+    "predicted": "parachute, chute",
+    "alternative": "swing",
+    "original_score": 0.3258584439754486,
+    "margin": -0.04579111933708191
+  },
+  {
+    "filename": "n01945685_24520.JPEG",
+    "annotation_cls": "slug",
+    "predicted": "slug",
+    "alternative": "green snake, grass snake",
+    "original_score": 0.29412636160850525,
+    "margin": -0.04600134491920471
+  },
+  {
+    "filename": "n04493381_22788.JPEG",
+    "annotation_cls": "tub, vat",
+    "predicted": "tub, vat",
+    "alternative": "shoe shop, shoe-shop, shoe store",
+    "original_score": 0.27523869276046753,
+    "margin": -0.04628649353981018
+  },
+  {
+    "filename": "n03584254_735.JPEG",
+    "annotation_cls": "iPod",
+    "predicted": "iPod",
+    "alternative": "notebook, notebook computer",
+    "original_score": 0.337508887052536,
+    "margin": -0.04630851745605469
+  },
+  {
+    "filename": "n02808304_5821.JPEG",
+    "annotation_cls": "bath towel",
+    "predicted": "bath towel",
+    "alternative": "pillow",
+    "original_score": 0.2864869236946106,
+    "margin": -0.04631158709526062
+  },
+  {
+    "filename": "n02408429_1735.JPEG",
+    "annotation_cls": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "predicted": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "alternative": "warthog",
+    "original_score": 0.3188280761241913,
+    "margin": -0.046540141105651855
+  },
+  {
+    "filename": "n02483708_1432.JPEG",
+    "annotation_cls": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "predicted": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.33622753620147705,
+    "margin": -0.047029584646224976
+  },
+  {
+    "filename": "n02704792_11626.JPEG",
+    "annotation_cls": "amphibian, amphibious vehicle",
+    "predicted": "amphibian, amphibious vehicle",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.34623733162879944,
+    "margin": -0.04716610908508301
+  },
+  {
+    "filename": "n01734418_7800.JPEG",
+    "annotation_cls": "king snake, kingsnake",
+    "predicted": "king snake, kingsnake",
+    "alternative": "green snake, grass snake",
+    "original_score": 0.3211212456226349,
+    "margin": -0.04728707671165466
+  },
+  {
+    "filename": "n02490219_2918.JPEG",
+    "annotation_cls": "marmoset",
+    "predicted": "marmoset",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.36064833402633667,
+    "margin": -0.04753217101097107
+  },
+  {
+    "filename": "n02951358_9884.JPEG",
+    "annotation_cls": "canoe",
+    "predicted": "canoe",
+    "alternative": "dogsled, dog sled, dog sleigh",
+    "original_score": 0.32265233993530273,
+    "margin": -0.048242032527923584
+  },
+  {
+    "filename": "n03920288_3077.JPEG",
+    "annotation_cls": "Petri dish",
+    "predicted": "Petri dish",
+    "alternative": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "original_score": 0.27392616868019104,
+    "margin": -0.04834026098251343
+  },
+  {
+    "filename": "n03188531_34081.JPEG",
+    "annotation_cls": "diaper, nappy, napkin",
+    "predicted": "diaper, nappy, napkin",
+    "alternative": "bath towel",
+    "original_score": 0.29230913519859314,
+    "margin": -0.04837790131568909
+  },
+  {
+    "filename": "n04141076_41342.JPEG",
+    "annotation_cls": "sax, saxophone",
+    "predicted": "sax, saxophone",
+    "alternative": "swing",
+    "original_score": 0.29019856452941895,
+    "margin": -0.04841849207878113
+  },
+  {
+    "filename": "n02483708_2739.JPEG",
+    "annotation_cls": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "predicted": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.31887221336364746,
+    "margin": -0.04846206307411194
+  },
+  {
+    "filename": "n03617480_6458.JPEG",
+    "annotation_cls": "kimono",
+    "predicted": "kimono",
+    "alternative": "shoji",
+    "original_score": 0.3189702033996582,
+    "margin": -0.04851192235946655
+  },
+  {
+    "filename": "n01818515_9798.JPEG",
+    "annotation_cls": "macaw",
+    "predicted": "macaw",
+    "alternative": "toucan",
+    "original_score": 0.3248487114906311,
+    "margin": -0.04908779263496399
+  },
+  {
+    "filename": "n02497673_4417.JPEG",
+    "annotation_cls": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "predicted": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "alternative": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "original_score": 0.29819774627685547,
+    "margin": -0.04995518922805786
+  },
+  {
+    "filename": "n09246464_10272.JPEG",
+    "annotation_cls": "cliff, drop, drop-off",
+    "predicted": "cliff, drop, drop-off",
+    "alternative": "canoe",
+    "original_score": 0.2816941738128662,
+    "margin": -0.04996848106384277
+  },
+  {
+    "filename": "n01773157_9458.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "black and gold garden spider, Argiope aurantia",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.35136088728904724,
+    "margin": -0.05001237988471985
+  },
+  {
+    "filename": "n02111277_371.JPEG",
+    "annotation_cls": "Newfoundland, Newfoundland dog",
+    "predicted": "Newfoundland, Newfoundland dog",
+    "alternative": "chow, chow chow",
+    "original_score": 0.32491374015808105,
+    "margin": -0.05002230405807495
+  },
+  {
+    "filename": "n03942813_2268.JPEG",
+    "annotation_cls": "ping-pong ball",
+    "predicted": "ping-pong ball",
+    "alternative": "tripod",
+    "original_score": 0.2914016842842102,
+    "margin": -0.050473883748054504
+  },
+  {
+    "filename": "n02105641_1605.JPEG",
+    "annotation_cls": "Old English sheepdog, bobtail",
+    "predicted": "Old English sheepdog, bobtail",
+    "alternative": "collie",
+    "original_score": 0.31724226474761963,
+    "margin": -0.05085200071334839
+  },
+  {
+    "filename": "n01818515_14255.JPEG",
+    "annotation_cls": "macaw",
+    "predicted": "macaw",
+    "alternative": "toucan",
+    "original_score": 0.32976508140563965,
+    "margin": -0.05127757787704468
+  },
+  {
+    "filename": "n04344873_3227.JPEG",
+    "annotation_cls": "studio couch, day bed",
+    "predicted": "studio couch, day bed",
+    "alternative": "pillow",
+    "original_score": 0.29898157715797424,
+    "margin": -0.05127817392349243
+  },
+  {
+    "filename": "n03617480_2325.JPEG",
+    "annotation_cls": "kimono",
+    "predicted": "kimono",
+    "alternative": "shoji",
+    "original_score": 0.30752789974212646,
+    "margin": -0.0515671968460083
+  },
+  {
+    "filename": "n01818515_8813.JPEG",
+    "annotation_cls": "macaw",
+    "predicted": "macaw",
+    "alternative": "toucan",
+    "original_score": 0.3302660286426544,
+    "margin": -0.05165448784828186
+  },
+  {
+    "filename": "n01729977_12833.JPEG",
+    "annotation_cls": "green snake, grass snake",
+    "predicted": "green snake, grass snake",
+    "alternative": "king snake, kingsnake",
+    "original_score": 0.3272658586502075,
+    "margin": -0.05226290225982666
+  },
+  {
+    "filename": "n02397096_1536.JPEG",
+    "annotation_cls": "warthog",
+    "predicted": "warthog",
+    "alternative": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "original_score": 0.3002963066101074,
+    "margin": -0.05247870087623596
+  },
+  {
+    "filename": "n02708093_5977.JPEG",
+    "annotation_cls": "analog clock",
+    "predicted": "analog clock",
+    "alternative": "scale, weighing machine",
+    "original_score": 0.2986087501049042,
+    "margin": -0.0524798184633255
+  },
+  {
+    "filename": "n04404412_15929.JPEG",
+    "annotation_cls": "television, television system",
+    "predicted": "television, television system",
+    "alternative": "iPod",
+    "original_score": 0.3212178945541382,
+    "margin": -0.05256539583206177
+  },
+  {
+    "filename": "n07584110_3107.JPEG",
+    "annotation_cls": "consomme",
+    "predicted": "consomme",
+    "alternative": "ladle",
+    "original_score": 0.310185968875885,
+    "margin": -0.05285078287124634
+  },
+  {
+    "filename": "n09246464_21388.JPEG",
+    "annotation_cls": "cliff, drop, drop-off",
+    "predicted": "cliff, drop, drop-off",
+    "alternative": "castle",
+    "original_score": 0.29684409499168396,
+    "margin": -0.05319151282310486
+  },
+  {
+    "filename": "n04371774_13983.JPEG",
+    "annotation_cls": "swing",
+    "predicted": "swing",
+    "alternative": "parachute, chute",
+    "original_score": 0.30708998441696167,
+    "margin": -0.05348983407020569
+  },
+  {
+    "filename": "n03534580_15037.JPEG",
+    "annotation_cls": "hoopskirt, crinoline",
+    "predicted": "hoopskirt, crinoline",
+    "alternative": "kimono",
+    "original_score": 0.3021802008152008,
+    "margin": -0.05370643734931946
+  },
+  {
+    "filename": "n02112137_14988.JPEG",
+    "annotation_cls": "chow, chow chow",
+    "predicted": "chow, chow chow",
+    "alternative": "shoji",
+    "original_score": 0.329784095287323,
+    "margin": -0.05432829260826111
+  },
+  {
+    "filename": "n03617480_17680.JPEG",
+    "annotation_cls": "kimono",
+    "predicted": "kimono",
+    "alternative": "vestment",
+    "original_score": 0.29683125019073486,
+    "margin": -0.054468780755996704
+  },
+  {
+    "filename": "n02708093_6005.JPEG",
+    "annotation_cls": "analog clock",
+    "predicted": "analog clock",
+    "alternative": "scale, weighing machine",
+    "original_score": 0.2908649444580078,
+    "margin": -0.054508984088897705
+  },
+  {
+    "filename": "n07880968_9617.JPEG",
+    "annotation_cls": "burrito",
+    "predicted": "burrito",
+    "alternative": "diaper, nappy, napkin",
+    "original_score": 0.31642234325408936,
+    "margin": -0.0545729398727417
+  },
+  {
+    "filename": "n01843383_2109.JPEG",
+    "annotation_cls": "toucan",
+    "predicted": "toucan",
+    "alternative": "macaw",
+    "original_score": 0.3696631193161011,
+    "margin": -0.05477327108383179
+  },
+  {
+    "filename": "n02980441_6201.JPEG",
+    "annotation_cls": "castle",
+    "predicted": "castle",
+    "alternative": "cliff, drop, drop-off",
+    "original_score": 0.3019663393497467,
+    "margin": -0.05504444241523743
+  },
+  {
+    "filename": "n02808304_13275.JPEG",
+    "annotation_cls": "bath towel",
+    "predicted": "bath towel",
+    "alternative": "diaper, nappy, napkin",
+    "original_score": 0.30708274245262146,
+    "margin": -0.055530041456222534
+  },
+  {
+    "filename": "n02111277_2246.JPEG",
+    "annotation_cls": "Newfoundland, Newfoundland dog",
+    "predicted": "Newfoundland, Newfoundland dog",
+    "alternative": "bull mastiff",
+    "original_score": 0.3553025424480438,
+    "margin": -0.056194305419921875
+  },
+  {
+    "filename": "n03216828_34881.JPEG",
+    "annotation_cls": "dock, dockage, docking facility",
+    "predicted": "dock, dockage, docking facility",
+    "alternative": "shoji",
+    "original_score": 0.2810658812522888,
+    "margin": -0.05650965869426727
+  },
+  {
+    "filename": "n02980441_182.JPEG",
+    "annotation_cls": "castle",
+    "predicted": "castle",
+    "alternative": "barn",
+    "original_score": 0.27854251861572266,
+    "margin": -0.056521251797676086
+  },
+  {
+    "filename": "n02808304_19449.JPEG",
+    "annotation_cls": "bath towel",
+    "predicted": "bath towel",
+    "alternative": "diaper, nappy, napkin",
+    "original_score": 0.307643324136734,
+    "margin": -0.05687570571899414
+  },
+  {
+    "filename": "n03617480_2897.JPEG",
+    "annotation_cls": "kimono",
+    "predicted": "kimono",
+    "alternative": "shoji",
+    "original_score": 0.3414711356163025,
+    "margin": -0.057217150926589966
+  },
+  {
+    "filename": "n03938244_21884.JPEG",
+    "annotation_cls": "pillow",
+    "predicted": "pillow",
+    "alternative": "iPod",
+    "original_score": 0.3336215317249298,
+    "margin": -0.057335108518600464
+  },
+  {
+    "filename": "n01955084_9872.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "predicted": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "alternative": "slug",
+    "original_score": 0.35280829668045044,
+    "margin": -0.057360559701919556
+  },
+  {
+    "filename": "n02408429_8018.JPEG",
+    "annotation_cls": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "predicted": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "alternative": "warthog",
+    "original_score": 0.3539811968803406,
+    "margin": -0.05742168426513672
+  },
+  {
+    "filename": "n02497673_2607.JPEG",
+    "annotation_cls": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "predicted": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.34221208095550537,
+    "margin": -0.05742460489273071
+  },
+  {
+    "filename": "n01770081_420.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "predicted": "harvestman, daddy longlegs, Phalangium opilio",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.3464690148830414,
+    "margin": -0.05788999795913696
+  },
+  {
+    "filename": "n04146614_10525.JPEG",
+    "annotation_cls": "school bus",
+    "predicted": "school bus",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.2886807918548584,
+    "margin": -0.05812773108482361
+  },
+  {
+    "filename": "n04118538_1346.JPEG",
+    "annotation_cls": "rugby ball",
+    "predicted": "rugby ball",
+    "alternative": "ping-pong ball",
+    "original_score": 0.3098781704902649,
+    "margin": -0.05816420912742615
+  },
+  {
+    "filename": "n03584254_7351.JPEG",
+    "annotation_cls": "iPod",
+    "predicted": "iPod",
+    "alternative": "chow, chow chow",
+    "original_score": 0.32442429661750793,
+    "margin": -0.05871334671974182
+  },
+  {
+    "filename": "n01774384_6236.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "predicted": "black widow, Latrodectus mactans",
+    "alternative": "harvestman, daddy longlegs, Phalangium opilio",
+    "original_score": 0.3243909478187561,
+    "margin": -0.05875581502914429
+  },
+  {
+    "filename": "n03584254_6310.JPEG",
+    "annotation_cls": "iPod",
+    "predicted": "iPod",
+    "alternative": "crate",
+    "original_score": 0.31872159242630005,
+    "margin": -0.05895844101905823
+  },
+  {
+    "filename": "n02105641_314.JPEG",
+    "annotation_cls": "Old English sheepdog, bobtail",
+    "predicted": "Old English sheepdog, bobtail",
+    "alternative": "collie",
+    "original_score": 0.3528463840484619,
+    "margin": -0.059417545795440674
+  },
+  {
+    "filename": "n02895154_13805.JPEG",
+    "annotation_cls": "breastplate, aegis, egis",
+    "predicted": "breastplate, aegis, egis",
+    "alternative": "military uniform",
+    "original_score": 0.3193763494491577,
+    "margin": -0.0595269501209259
+  },
+  {
+    "filename": "n03127925_9755.JPEG",
+    "annotation_cls": "crate",
+    "predicted": "crate",
+    "alternative": "television, television system",
+    "original_score": 0.3171031177043915,
+    "margin": -0.059751957654953
+  },
+  {
+    "filename": "n01773157_9469.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "black and gold garden spider, Argiope aurantia",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.3544575572013855,
+    "margin": -0.06031849980354309
+  },
+  {
+    "filename": "n02408429_150.JPEG",
+    "annotation_cls": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "predicted": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "alternative": "warthog",
+    "original_score": 0.351651668548584,
+    "margin": -0.06038588285446167
+  },
+  {
+    "filename": "n02965783_1294.JPEG",
+    "annotation_cls": "car mirror",
+    "predicted": "car mirror",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.3052288293838501,
+    "margin": -0.06041894853115082
+  },
+  {
+    "filename": "n04493381_19545.JPEG",
+    "annotation_cls": "tub, vat",
+    "predicted": "tub, vat",
+    "alternative": "bath towel",
+    "original_score": 0.29685264825820923,
+    "margin": -0.06044243276119232
+  },
+  {
+    "filename": "n04023962_17599.JPEG",
+    "annotation_cls": "punching bag, punch bag, punching ball, punchball",
+    "predicted": "punching bag, punch bag, punching ball, punchball",
+    "alternative": "slug",
+    "original_score": 0.2721235752105713,
+    "margin": -0.06144821643829346
+  },
+  {
+    "filename": "n02980441_7246.JPEG",
+    "annotation_cls": "castle",
+    "predicted": "castle",
+    "alternative": "cliff, drop, drop-off",
+    "original_score": 0.2911052703857422,
+    "margin": -0.06150323152542114
+  },
+  {
+    "filename": "n03314780_1028.JPEG",
+    "annotation_cls": "face powder",
+    "predicted": "face powder",
+    "alternative": "tub, vat",
+    "original_score": 0.28185340762138367,
+    "margin": -0.06166014075279236
+  },
+  {
+    "filename": "n03888257_2327.JPEG",
+    "annotation_cls": "parachute, chute",
+    "predicted": "parachute, chute",
+    "alternative": "swing",
+    "original_score": 0.31654852628707886,
+    "margin": -0.061714619398117065
+  },
+  {
+    "filename": "n03930630_17770.JPEG",
+    "annotation_cls": "pickup, pickup truck",
+    "predicted": "pickup, pickup truck",
+    "alternative": "school bus",
+    "original_score": 0.29610109329223633,
+    "margin": -0.061759620904922485
+  },
+  {
+    "filename": "n07754684_18145.JPEG",
+    "annotation_cls": "jackfruit, jak, jack",
+    "predicted": "jackfruit, jak, jack",
+    "alternative": "pineapple, ananas",
+    "original_score": 0.3410656452178955,
+    "margin": -0.06262999773025513
+  },
+  {
+    "filename": "n03444034_11286.JPEG",
+    "annotation_cls": "go-kart",
+    "predicted": "go-kart",
+    "alternative": "chain",
+    "original_score": 0.30832433700561523,
+    "margin": -0.06270389258861542
+  },
+  {
+    "filename": "n03376595_2107.JPEG",
+    "annotation_cls": "folding chair",
+    "predicted": "folding chair",
+    "alternative": "swing",
+    "original_score": 0.29695796966552734,
+    "margin": -0.06306929886341095
+  },
+  {
+    "filename": "n04344873_1285.JPEG",
+    "annotation_cls": "studio couch, day bed",
+    "predicted": "studio couch, day bed",
+    "alternative": "pillow",
+    "original_score": 0.2960653305053711,
+    "margin": -0.06313633918762207
+  },
+  {
+    "filename": "n02793495_2905.JPEG",
+    "annotation_cls": "barn",
+    "predicted": "barn",
+    "alternative": "apiary, bee house",
+    "original_score": 0.3186715543270111,
+    "margin": -0.06346502900123596
+  },
+  {
+    "filename": "n07753275_9935.JPEG",
+    "annotation_cls": "pineapple, ananas",
+    "predicted": "pineapple, ananas",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.31477171182632446,
+    "margin": -0.06359818577766418
+  },
+  {
+    "filename": "n01729977_11814.JPEG",
+    "annotation_cls": "green snake, grass snake",
+    "predicted": "green snake, grass snake",
+    "alternative": "king snake, kingsnake",
+    "original_score": 0.3537011444568634,
+    "margin": -0.06372162699699402
+  },
+  {
+    "filename": "n02112137_11163.JPEG",
+    "annotation_cls": "chow, chow chow",
+    "predicted": "chow, chow chow",
+    "alternative": "shoji",
+    "original_score": 0.350239634513855,
+    "margin": -0.06375330686569214
+  },
+  {
+    "filename": "n04118538_9387.JPEG",
+    "annotation_cls": "rugby ball",
+    "predicted": "rugby ball",
+    "alternative": "collie",
+    "original_score": 0.27996253967285156,
+    "margin": -0.06385570764541626
+  },
+  {
+    "filename": "n02965783_4596.JPEG",
+    "annotation_cls": "car mirror",
+    "predicted": "car mirror",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.3011990785598755,
+    "margin": -0.06395937502384186
+  },
+  {
+    "filename": "n02397096_559.JPEG",
+    "annotation_cls": "warthog",
+    "predicted": "warthog",
+    "alternative": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+    "original_score": 0.33002227544784546,
+    "margin": -0.06396675109863281
+  },
+  {
+    "filename": "n03938244_26258.JPEG",
+    "annotation_cls": "pillow",
+    "predicted": "pillow",
+    "alternative": "studio couch, day bed",
+    "original_score": 0.2840683162212372,
+    "margin": -0.06403452157974243
+  },
+  {
+    "filename": "n03095699_32513.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "container ship, containership, container vessel",
+    "alternative": "dock, dockage, docking facility",
+    "original_score": 0.3251277804374695,
+    "margin": -0.06404662132263184
+  },
+  {
+    "filename": "n01843065_3425.JPEG",
+    "annotation_cls": "jacamar",
+    "predicted": "jacamar",
+    "alternative": "toucan",
+    "original_score": 0.34948280453681946,
+    "margin": -0.06408512592315674
+  },
+  {
+    "filename": "n02112137_15478.JPEG",
+    "annotation_cls": "chow, chow chow",
+    "predicted": "chow, chow chow",
+    "alternative": "shoji",
+    "original_score": 0.34995710849761963,
+    "margin": -0.06423398852348328
+  },
+  {
+    "filename": "n04146614_10276.JPEG",
+    "annotation_cls": "school bus",
+    "predicted": "school bus",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.34302711486816406,
+    "margin": -0.06429538130760193
+  },
+  {
+    "filename": "n03095699_23303.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "container ship, containership, container vessel",
+    "alternative": "dock, dockage, docking facility",
+    "original_score": 0.326366126537323,
+    "margin": -0.06458896398544312
+  },
+  {
+    "filename": "n04532106_2304.JPEG",
+    "annotation_cls": "vestment",
+    "predicted": "vestment",
+    "alternative": "military uniform",
+    "original_score": 0.30341267585754395,
+    "margin": -0.06464394927024841
+  },
+  {
+    "filename": "n04540053_1917.JPEG",
+    "annotation_cls": "volleyball",
+    "predicted": "volleyball",
+    "alternative": "shoji",
+    "original_score": 0.3021974563598633,
+    "margin": -0.06495107710361481
+  },
+  {
+    "filename": "n02727426_15810.JPEG",
+    "annotation_cls": "apiary, bee house",
+    "predicted": "apiary, bee house",
+    "alternative": "crate",
+    "original_score": 0.3126346468925476,
+    "margin": -0.06508970260620117
+  },
+  {
+    "filename": "n02397096_2519.JPEG",
+    "annotation_cls": "warthog",
+    "predicted": "warthog",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.3189004361629486,
+    "margin": -0.06548607349395752
+  },
+  {
+    "filename": "n03832673_21568.JPEG",
+    "annotation_cls": "notebook, notebook computer",
+    "predicted": "notebook, notebook computer",
+    "alternative": "television, television system",
+    "original_score": 0.336055725812912,
+    "margin": -0.06564447283744812
+  },
+  {
+    "filename": "n02085620_16169.JPEG",
+    "annotation_cls": "Chihuahua",
+    "predicted": "Chihuahua",
+    "alternative": "Ibizan hound, Ibizan Podenco",
+    "original_score": 0.32527798414230347,
+    "margin": -0.06576359272003174
+  },
+  {
+    "filename": "n04485082_5279.JPEG",
+    "annotation_cls": "tripod",
+    "predicted": "tripod",
+    "alternative": "folding chair",
+    "original_score": 0.34312623739242554,
+    "margin": -0.06650286912918091
+  },
+  {
+    "filename": "n03444034_2533.JPEG",
+    "annotation_cls": "go-kart",
+    "predicted": "go-kart",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.30894917249679565,
+    "margin": -0.06678132712841034
+  },
+  {
+    "filename": "n03444034_5779.JPEG",
+    "annotation_cls": "go-kart",
+    "predicted": "go-kart",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.31016191840171814,
+    "margin": -0.06741176545619965
+  },
+  {
+    "filename": "n02085620_1471.JPEG",
+    "annotation_cls": "Chihuahua",
+    "predicted": "Chihuahua",
+    "alternative": "shoe shop, shoe-shop, shoe store",
+    "original_score": 0.3020477294921875,
+    "margin": -0.06756570935249329
+  },
+  {
+    "filename": "n04200800_14826.JPEG",
+    "annotation_cls": "shoe shop, shoe-shop, shoe store",
+    "predicted": "shoe shop, shoe-shop, shoe store",
+    "alternative": "military uniform",
+    "original_score": 0.3064441978931427,
+    "margin": -0.06775465607643127
+  },
+  {
+    "filename": "n01773157_2298.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "predicted": "black and gold garden spider, Argiope aurantia",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.3479117155075073,
+    "margin": -0.06787455081939697
+  },
+  {
+    "filename": "n03208938_12941.JPEG",
+    "annotation_cls": "disk brake, disc brake",
+    "predicted": "disk brake, disc brake",
+    "alternative": "breastplate, aegis, egis",
+    "original_score": 0.3398376405239105,
+    "margin": -0.06804859638214111
+  },
+  {
+    "filename": "n02167151_6137.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "predicted": "ground beetle, carabid beetle",
+    "alternative": "slug",
+    "original_score": 0.3057175576686859,
+    "margin": -0.06821300089359283
+  },
+  {
+    "filename": "n04398044_16560.JPEG",
+    "annotation_cls": "teapot",
+    "predicted": "teapot",
+    "alternative": "hoopskirt, crinoline",
+    "original_score": 0.32627421617507935,
+    "margin": -0.068227618932724
+  },
+  {
+    "filename": "n03763968_4329.JPEG",
+    "annotation_cls": "military uniform",
+    "predicted": "military uniform",
+    "alternative": "warthog",
+    "original_score": 0.3102230727672577,
+    "margin": -0.06825524568557739
+  },
+  {
+    "filename": "n03930630_14592.JPEG",
+    "annotation_cls": "pickup, pickup truck",
+    "predicted": "pickup, pickup truck",
+    "alternative": "go-kart",
+    "original_score": 0.27691107988357544,
+    "margin": -0.06885090470314026
+  },
+  {
+    "filename": "n04404412_24059.JPEG",
+    "annotation_cls": "television, television system",
+    "predicted": "television, television system",
+    "alternative": "volleyball",
+    "original_score": 0.3061004877090454,
+    "margin": -0.06888465583324432
+  },
+  {
+    "filename": "n07871810_6765.JPEG",
+    "annotation_cls": "meat loaf, meatloaf",
+    "predicted": "meat loaf, meatloaf",
+    "alternative": "burrito",
+    "original_score": 0.360033243894577,
+    "margin": -0.06958439946174622
+  },
+  {
+    "filename": "n02108422_1400.JPEG",
+    "annotation_cls": "bull mastiff",
+    "predicted": "bull mastiff",
+    "alternative": "warthog",
+    "original_score": 0.30098772048950195,
+    "margin": -0.06963017582893372
+  },
+  {
+    "filename": "n02965783_6912.JPEG",
+    "annotation_cls": "car mirror",
+    "predicted": "car mirror",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.31204065680503845,
+    "margin": -0.06966191530227661
+  },
+  {
+    "filename": "n03325584_12593.JPEG",
+    "annotation_cls": "feather boa, boa",
+    "predicted": "feather boa, boa",
+    "alternative": "macaw",
+    "original_score": 0.34619539976119995,
+    "margin": -0.07003280520439148
+  },
+  {
+    "filename": "n07753275_11250.JPEG",
+    "annotation_cls": "pineapple, ananas",
+    "predicted": "pineapple, ananas",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.3409736156463623,
+    "margin": -0.07046571373939514
+  },
+  {
+    "filename": "n02727426_18996.JPEG",
+    "annotation_cls": "apiary, bee house",
+    "predicted": "apiary, bee house",
+    "alternative": "tub, vat",
+    "original_score": 0.3148876428604126,
+    "margin": -0.07068271934986115
+  },
+  {
+    "filename": "n03314780_5949.JPEG",
+    "annotation_cls": "face powder",
+    "predicted": "face powder",
+    "alternative": "shoji",
+    "original_score": 0.31853681802749634,
+    "margin": -0.07079558074474335
+  },
+  {
+    "filename": "n13054560_568.JPEG",
+    "annotation_cls": "bolete",
+    "predicted": "bolete",
+    "alternative": "slug",
+    "original_score": 0.3155542016029358,
+    "margin": -0.07097789645195007
+  },
+  {
+    "filename": "n02085620_2324.JPEG",
+    "annotation_cls": "Chihuahua",
+    "predicted": "Chihuahua",
+    "alternative": "daisy",
+    "original_score": 0.32720473408699036,
+    "margin": -0.07099464535713196
+  },
+  {
+    "filename": "n03208938_1484.JPEG",
+    "annotation_cls": "disk brake, disc brake",
+    "predicted": "disk brake, disc brake",
+    "alternative": "chain",
+    "original_score": 0.3588867783546448,
+    "margin": -0.07101547718048096
+  },
+  {
+    "filename": "n04525305_14570.JPEG",
+    "annotation_cls": "vending machine",
+    "predicted": "vending machine",
+    "alternative": "shoji",
+    "original_score": 0.3039528429508209,
+    "margin": -0.07132089138031006
+  },
+  {
+    "filename": "n07880968_6843.JPEG",
+    "annotation_cls": "burrito",
+    "predicted": "burrito",
+    "alternative": "head cabbage",
+    "original_score": 0.3256407082080841,
+    "margin": -0.07201576232910156
+  },
+  {
+    "filename": "n02999410_3281.JPEG",
+    "annotation_cls": "chain",
+    "predicted": "chain",
+    "alternative": "dock, dockage, docking facility",
+    "original_score": 0.33680349588394165,
+    "margin": -0.07208213210105896
+  },
+  {
+    "filename": "n03763968_862.JPEG",
+    "annotation_cls": "military uniform",
+    "predicted": "military uniform",
+    "alternative": "vestment",
+    "original_score": 0.31613582372665405,
+    "margin": -0.07223311066627502
+  },
+  {
+    "filename": "n04525305_10210.JPEG",
+    "annotation_cls": "vending machine",
+    "predicted": "vending machine",
+    "alternative": "shoe shop, shoe-shop, shoe store",
+    "original_score": 0.33114904165267944,
+    "margin": -0.0726969838142395
+  },
+  {
+    "filename": "n01498041_7784.JPEG",
+    "annotation_cls": "stingray",
+    "predicted": "stingray",
+    "alternative": "pillow",
+    "original_score": 0.3369622230529785,
+    "margin": -0.07270392775535583
+  },
+  {
+    "filename": "n04532106_11272.JPEG",
+    "annotation_cls": "vestment",
+    "predicted": "vestment",
+    "alternative": "organ, pipe organ",
+    "original_score": 0.3330196440219879,
+    "margin": -0.07271018624305725
+  },
+  {
+    "filename": "n04371774_2143.JPEG",
+    "annotation_cls": "swing",
+    "predicted": "swing",
+    "alternative": "chain",
+    "original_score": 0.3281067907810211,
+    "margin": -0.07314056158065796
+  },
+  {
+    "filename": "n01796340_243.JPEG",
+    "annotation_cls": "ptarmigan",
+    "predicted": "ptarmigan",
+    "alternative": "chain",
+    "original_score": 0.3134525418281555,
+    "margin": -0.07333946228027344
+  },
+  {
+    "filename": "n04023962_24673.JPEG",
+    "annotation_cls": "punching bag, punch bag, punching ball, punchball",
+    "predicted": "punching bag, punch bag, punching ball, punchball",
+    "alternative": "shoji",
+    "original_score": 0.36180540919303894,
+    "margin": -0.07371330261230469
+  },
+  {
+    "filename": "n04118538_8999.JPEG",
+    "annotation_cls": "rugby ball",
+    "predicted": "rugby ball",
+    "alternative": "punching bag, punch bag, punching ball, punchball",
+    "original_score": 0.314861923456192,
+    "margin": -0.07389503717422485
+  },
+  {
+    "filename": "n01770081_28647.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "predicted": "harvestman, daddy longlegs, Phalangium opilio",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.35898342728614807,
+    "margin": -0.07389643788337708
+  },
+  {
+    "filename": "n03208938_18597.JPEG",
+    "annotation_cls": "disk brake, disc brake",
+    "predicted": "disk brake, disc brake",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.3355746269226074,
+    "margin": -0.07414627075195312
+  },
+  {
+    "filename": "n04404412_2069.JPEG",
+    "annotation_cls": "television, television system",
+    "predicted": "television, television system",
+    "alternative": "iPod",
+    "original_score": 0.3064802885055542,
+    "margin": -0.07500350475311279
+  },
+  {
+    "filename": "n02108422_632.JPEG",
+    "annotation_cls": "bull mastiff",
+    "predicted": "bull mastiff",
+    "alternative": "chow, chow chow",
+    "original_score": 0.32917821407318115,
+    "margin": -0.07532155513763428
+  },
+  {
+    "filename": "n02328150_4136.JPEG",
+    "annotation_cls": "Angora, Angora rabbit",
+    "predicted": "Angora, Angora rabbit",
+    "alternative": "pillow",
+    "original_score": 0.34930717945098877,
+    "margin": -0.07555845379829407
+  },
+  {
+    "filename": "n04179913_12289.JPEG",
+    "annotation_cls": "sewing machine",
+    "predicted": "sewing machine",
+    "alternative": "scale, weighing machine",
+    "original_score": 0.3429245352745056,
+    "margin": -0.07564011216163635
+  },
+  {
+    "filename": "n02980441_21276.JPEG",
+    "annotation_cls": "castle",
+    "predicted": "castle",
+    "alternative": "television, television system",
+    "original_score": 0.28279319405555725,
+    "margin": -0.07583722472190857
+  },
+  {
+    "filename": "n01945685_12720.JPEG",
+    "annotation_cls": "slug",
+    "predicted": "slug",
+    "alternative": "green snake, grass snake",
+    "original_score": 0.3438658118247986,
+    "margin": -0.07586503028869629
+  },
+  {
+    "filename": "n04525305_11118.JPEG",
+    "annotation_cls": "vending machine",
+    "predicted": "vending machine",
+    "alternative": "wallet, billfold, notecase, pocketbook",
+    "original_score": 0.33976221084594727,
+    "margin": -0.0763283371925354
+  },
+  {
+    "filename": "n13054560_1690.JPEG",
+    "annotation_cls": "bolete",
+    "predicted": "bolete",
+    "alternative": "slug",
+    "original_score": 0.3527649939060211,
+    "margin": -0.07644698023796082
+  },
+  {
+    "filename": "n04179913_11138.JPEG",
+    "annotation_cls": "sewing machine",
+    "predicted": "sewing machine",
+    "alternative": "iPod",
+    "original_score": 0.3418922424316406,
+    "margin": -0.07646903395652771
+  },
+  {
+    "filename": "n03888257_11697.JPEG",
+    "annotation_cls": "parachute, chute",
+    "predicted": "parachute, chute",
+    "alternative": "cliff, drop, drop-off",
+    "original_score": 0.3398735523223877,
+    "margin": -0.07652938365936279
+  },
+  {
+    "filename": "n03920288_8922.JPEG",
+    "annotation_cls": "Petri dish",
+    "predicted": "Petri dish",
+    "alternative": "face powder",
+    "original_score": 0.3104143738746643,
+    "margin": -0.07659715414047241
+  },
+  {
+    "filename": "n07714571_6070.JPEG",
+    "annotation_cls": "head cabbage",
+    "predicted": "head cabbage",
+    "alternative": "slug",
+    "original_score": 0.3237379193305969,
+    "margin": -0.07722978293895721
+  },
+  {
+    "filename": "n03216828_29361.JPEG",
+    "annotation_cls": "dock, dockage, docking facility",
+    "predicted": "dock, dockage, docking facility",
+    "alternative": "container ship, containership, container vessel",
+    "original_score": 0.3400847911834717,
+    "margin": -0.07825741171836853
+  },
+  {
+    "filename": "n02793495_11222.JPEG",
+    "annotation_cls": "barn",
+    "predicted": "barn",
+    "alternative": "collie",
+    "original_score": 0.314203679561615,
+    "margin": -0.07836216688156128
+  },
+  {
+    "filename": "n07880968_4566.JPEG",
+    "annotation_cls": "burrito",
+    "predicted": "burrito",
+    "alternative": "diaper, nappy, napkin",
+    "original_score": 0.3262057900428772,
+    "margin": -0.07878348231315613
+  },
+  {
+    "filename": "n02708093_864.JPEG",
+    "annotation_cls": "analog clock",
+    "predicted": "analog clock",
+    "alternative": "rugby ball",
+    "original_score": 0.3249221444129944,
+    "margin": -0.07893896102905273
+  },
+  {
+    "filename": "n07871810_9978.JPEG",
+    "annotation_cls": "meat loaf, meatloaf",
+    "predicted": "meat loaf, meatloaf",
+    "alternative": "warthog",
+    "original_score": 0.3155333995819092,
+    "margin": -0.07903924584388733
+  },
+  {
+    "filename": "n02085620_17309.JPEG",
+    "annotation_cls": "Chihuahua",
+    "predicted": "Chihuahua",
+    "alternative": "daisy",
+    "original_score": 0.343066930770874,
+    "margin": -0.07922756671905518
+  },
+  {
+    "filename": "n04532106_2713.JPEG",
+    "annotation_cls": "vestment",
+    "predicted": "vestment",
+    "alternative": "military uniform",
+    "original_score": 0.30188512802124023,
+    "margin": -0.07959063351154327
+  },
+  {
+    "filename": "n13054560_859.JPEG",
+    "annotation_cls": "bolete",
+    "predicted": "bolete",
+    "alternative": "tripod",
+    "original_score": 0.3186197578907013,
+    "margin": -0.07981574535369873
+  },
+  {
+    "filename": "n02167151_13135.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "predicted": "ground beetle, carabid beetle",
+    "alternative": "warthog",
+    "original_score": 0.32364320755004883,
+    "margin": -0.07983222603797913
+  },
+  {
+    "filename": "n04023962_723.JPEG",
+    "annotation_cls": "punching bag, punch bag, punching ball, punchball",
+    "predicted": "punching bag, punch bag, punching ball, punchball",
+    "alternative": "ping-pong ball",
+    "original_score": 0.31320831179618835,
+    "margin": -0.07993078231811523
+  },
+  {
+    "filename": "n09246464_8750.JPEG",
+    "annotation_cls": "cliff, drop, drop-off",
+    "predicted": "cliff, drop, drop-off",
+    "alternative": "shoji",
+    "original_score": 0.3292721211910248,
+    "margin": -0.07998540997505188
+  },
+  {
+    "filename": "n01498041_13056.JPEG",
+    "annotation_cls": "stingray",
+    "predicted": "stingray",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.30063867568969727,
+    "margin": -0.08004233241081238
+  },
+  {
+    "filename": "n02793495_1231.JPEG",
+    "annotation_cls": "barn",
+    "predicted": "barn",
+    "alternative": "apiary, bee house",
+    "original_score": 0.3340090811252594,
+    "margin": -0.08011844754219055
+  },
+  {
+    "filename": "n03208938_10223.JPEG",
+    "annotation_cls": "disk brake, disc brake",
+    "predicted": "disk brake, disc brake",
+    "alternative": "switch, electric switch, electrical switch",
+    "original_score": 0.3324204683303833,
+    "margin": -0.08023378252983093
+  },
+  {
+    "filename": "n04141076_45626.JPEG",
+    "annotation_cls": "sax, saxophone",
+    "predicted": "sax, saxophone",
+    "alternative": "chain",
+    "original_score": 0.3223690390586853,
+    "margin": -0.08036568760871887
+  },
+  {
+    "filename": "n01955084_1665.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "predicted": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "alternative": "slug",
+    "original_score": 0.3672488331794739,
+    "margin": -0.08041766285896301
+  },
+  {
+    "filename": "n04505470_8603.JPEG",
+    "annotation_cls": "typewriter keyboard",
+    "predicted": "typewriter keyboard",
+    "alternative": "sax, saxophone",
+    "original_score": 0.29713016748428345,
+    "margin": -0.0806477814912796
+  },
+  {
+    "filename": "n03584254_5688.JPEG",
+    "annotation_cls": "iPod",
+    "predicted": "iPod",
+    "alternative": "notebook, notebook computer",
+    "original_score": 0.3282758295536041,
+    "margin": -0.08065049350261688
+  },
+  {
+    "filename": "n03218198_22725.JPEG",
+    "annotation_cls": "dogsled, dog sled, dog sleigh",
+    "predicted": "dogsled, dog sled, dog sleigh",
+    "alternative": "chain",
+    "original_score": 0.3154817819595337,
+    "margin": -0.08080612123012543
+  },
+  {
+    "filename": "n04179913_4.JPEG",
+    "annotation_cls": "sewing machine",
+    "predicted": "sewing machine",
+    "alternative": "vestment",
+    "original_score": 0.324909508228302,
+    "margin": -0.0812910795211792
+  },
+  {
+    "filename": "n02108422_852.JPEG",
+    "annotation_cls": "bull mastiff",
+    "predicted": "bull mastiff",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.3303297162055969,
+    "margin": -0.08132921159267426
+  },
+  {
+    "filename": "n11939491_9967.JPEG",
+    "annotation_cls": "daisy",
+    "predicted": "daisy",
+    "alternative": "chickadee",
+    "original_score": 0.31776905059814453,
+    "margin": -0.08165565133094788
+  },
+  {
+    "filename": "n03534580_4136.JPEG",
+    "annotation_cls": "hoopskirt, crinoline",
+    "predicted": "hoopskirt, crinoline",
+    "alternative": "vestment",
+    "original_score": 0.3267889618873596,
+    "margin": -0.08191066980361938
+  },
+  {
+    "filename": "n02328150_10808.JPEG",
+    "annotation_cls": "Angora, Angora rabbit",
+    "predicted": "Angora, Angora rabbit",
+    "alternative": "Old English sheepdog, bobtail",
+    "original_score": 0.3598131537437439,
+    "margin": -0.08201062679290771
+  },
+  {
+    "filename": "n01498041_4533.JPEG",
+    "annotation_cls": "stingray",
+    "predicted": "stingray",
+    "alternative": "ladle",
+    "original_score": 0.3493143916130066,
+    "margin": -0.08232718706130981
+  },
+  {
+    "filename": "n02497673_9657.JPEG",
+    "annotation_cls": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "predicted": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "alternative": "patas, hussar monkey, Erythrocebus patas",
+    "original_score": 0.34152668714523315,
+    "margin": -0.08233436942100525
+  },
+  {
+    "filename": "n02256656_2059.JPEG",
+    "annotation_cls": "cicada, cicala",
+    "predicted": "cicada, cicala",
+    "alternative": "green snake, grass snake",
+    "original_score": 0.33534371852874756,
+    "margin": -0.08255809545516968
+  },
+  {
+    "filename": "n02895154_25424.JPEG",
+    "annotation_cls": "breastplate, aegis, egis",
+    "predicted": "breastplate, aegis, egis",
+    "alternative": "vestment",
+    "original_score": 0.3593968451023102,
+    "margin": -0.08261743187904358
+  },
+  {
+    "filename": "n04179913_11575.JPEG",
+    "annotation_cls": "sewing machine",
+    "predicted": "sewing machine",
+    "alternative": "notebook, notebook computer",
+    "original_score": 0.34100255370140076,
+    "margin": -0.08267638087272644
+  },
+  {
+    "filename": "n07754684_3528.JPEG",
+    "annotation_cls": "jackfruit, jak, jack",
+    "predicted": "jackfruit, jak, jack",
+    "alternative": "pineapple, ananas",
+    "original_score": 0.35768207907676697,
+    "margin": -0.08300045132637024
+  },
+  {
+    "filename": "n02999410_29429.JPEG",
+    "annotation_cls": "chain",
+    "predicted": "chain",
+    "alternative": "swing",
+    "original_score": 0.3289618194103241,
+    "margin": -0.0832473635673523
+  },
+  {
+    "filename": "n02091244_12535.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "Ibizan hound, Ibizan Podenco",
+    "alternative": "English springer, English springer spaniel",
+    "original_score": 0.3481396436691284,
+    "margin": -0.08334660530090332
+  },
+  {
+    "filename": "n01729977_9235.JPEG",
+    "annotation_cls": "green snake, grass snake",
+    "predicted": "green snake, grass snake",
+    "alternative": "king snake, kingsnake",
+    "original_score": 0.35274410247802734,
+    "margin": -0.08343562483787537
+  },
+  {
+    "filename": "n07714571_15284.JPEG",
+    "annotation_cls": "head cabbage",
+    "predicted": "head cabbage",
+    "alternative": "diaper, nappy, napkin",
+    "original_score": 0.31521862745285034,
+    "margin": -0.08391338586807251
+  },
+  {
+    "filename": "n11939491_4465.JPEG",
+    "annotation_cls": "daisy",
+    "predicted": "daisy",
+    "alternative": "chickadee",
+    "original_score": 0.3207511007785797,
+    "margin": -0.08396822214126587
+  },
+  {
+    "filename": "n03854065_2014.JPEG",
+    "annotation_cls": "organ, pipe organ",
+    "predicted": "organ, pipe organ",
+    "alternative": "sax, saxophone",
+    "original_score": 0.3443683683872223,
+    "margin": -0.0842343270778656
+  },
+  {
+    "filename": "n01753488_19540.JPEG",
+    "annotation_cls": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "predicted": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "alternative": "king snake, kingsnake",
+    "original_score": 0.3441389501094818,
+    "margin": -0.08423709869384766
+  },
+  {
+    "filename": "n01774384_3493.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "predicted": "black widow, Latrodectus mactans",
+    "alternative": "harvestman, daddy longlegs, Phalangium opilio",
+    "original_score": 0.35377734899520874,
+    "margin": -0.08457577228546143
+  },
+  {
+    "filename": "n02108422_7263.JPEG",
+    "annotation_cls": "bull mastiff",
+    "predicted": "bull mastiff",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.3293451964855194,
+    "margin": -0.08459961414337158
+  },
+  {
+    "filename": "n04200800_16552.JPEG",
+    "annotation_cls": "shoe shop, shoe-shop, shoe store",
+    "predicted": "shoe shop, shoe-shop, shoe store",
+    "alternative": "chain",
+    "original_score": 0.30453288555145264,
+    "margin": -0.0848722755908966
+  },
+  {
+    "filename": "n03888257_5827.JPEG",
+    "annotation_cls": "parachute, chute",
+    "predicted": "parachute, chute",
+    "alternative": "cliff, drop, drop-off",
+    "original_score": 0.3371778726577759,
+    "margin": -0.08501410484313965
+  },
+  {
+    "filename": "n01770081_20383.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "predicted": "harvestman, daddy longlegs, Phalangium opilio",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.3740607500076294,
+    "margin": -0.08553555607795715
+  },
+  {
+    "filename": "n04398044_12061.JPEG",
+    "annotation_cls": "teapot",
+    "predicted": "teapot",
+    "alternative": "consomme",
+    "original_score": 0.31902170181274414,
+    "margin": -0.0856994092464447
+  },
+  {
+    "filename": "n03888257_17326.JPEG",
+    "annotation_cls": "parachute, chute",
+    "predicted": "parachute, chute",
+    "alternative": "warthog",
+    "original_score": 0.33499783277511597,
+    "margin": -0.08573409914970398
+  },
+  {
+    "filename": "n03584254_3585.JPEG",
+    "annotation_cls": "iPod",
+    "predicted": "iPod",
+    "alternative": "tripod",
+    "original_score": 0.31495118141174316,
+    "margin": -0.08609527349472046
+  },
+  {
+    "filename": "n03218198_4728.JPEG",
+    "annotation_cls": "dogsled, dog sled, dog sleigh",
+    "predicted": "dogsled, dog sled, dog sleigh",
+    "alternative": "parachute, chute",
+    "original_score": 0.32270705699920654,
+    "margin": -0.08633740246295929
+  },
+  {
+    "filename": "n03854065_13995.JPEG",
+    "annotation_cls": "organ, pipe organ",
+    "predicted": "organ, pipe organ",
+    "alternative": "crate",
+    "original_score": 0.3254322111606598,
+    "margin": -0.08716396987438202
+  },
+  {
+    "filename": "n04398044_858.JPEG",
+    "annotation_cls": "teapot",
+    "predicted": "teapot",
+    "alternative": "tub, vat",
+    "original_score": 0.33376309275627136,
+    "margin": -0.08744752407073975
+  },
+  {
+    "filename": "n04540053_3994.JPEG",
+    "annotation_cls": "volleyball",
+    "predicted": "volleyball",
+    "alternative": "rugby ball",
+    "original_score": 0.3260449171066284,
+    "margin": -0.08778443932533264
+  },
+  {
+    "filename": "n02328150_17886.JPEG",
+    "annotation_cls": "Angora, Angora rabbit",
+    "predicted": "Angora, Angora rabbit",
+    "alternative": "marmoset",
+    "original_score": 0.3514261245727539,
+    "margin": -0.08812510967254639
+  },
+  {
+    "filename": "n02108422_357.JPEG",
+    "annotation_cls": "bull mastiff",
+    "predicted": "bull mastiff",
+    "alternative": "chow, chow chow",
+    "original_score": 0.34188365936279297,
+    "margin": -0.08816224336624146
+  },
+  {
+    "filename": "n07754684_8815.JPEG",
+    "annotation_cls": "jackfruit, jak, jack",
+    "predicted": "jackfruit, jak, jack",
+    "alternative": "pineapple, ananas",
+    "original_score": 0.349099725484848,
+    "margin": -0.08835050463676453
+  },
+  {
+    "filename": "n01498041_6401.JPEG",
+    "annotation_cls": "stingray",
+    "predicted": "stingray",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.32437586784362793,
+    "margin": -0.08871781826019287
+  },
+  {
+    "filename": "n02704792_21502.JPEG",
+    "annotation_cls": "amphibian, amphibious vehicle",
+    "predicted": "amphibian, amphibious vehicle",
+    "alternative": "warthog",
+    "original_score": 0.36030450463294983,
+    "margin": -0.08880740404129028
+  },
+  {
+    "filename": "n01945685_8996.JPEG",
+    "annotation_cls": "slug",
+    "predicted": "slug",
+    "alternative": "green snake, grass snake",
+    "original_score": 0.33857399225234985,
+    "margin": -0.08891907334327698
+  },
+  {
+    "filename": "n01796340_5170.JPEG",
+    "annotation_cls": "ptarmigan",
+    "predicted": "ptarmigan",
+    "alternative": "English springer, English springer spaniel",
+    "original_score": 0.36495673656463623,
+    "margin": -0.08924490213394165
+  },
+  {
+    "filename": "n02704792_20089.JPEG",
+    "annotation_cls": "amphibian, amphibious vehicle",
+    "predicted": "amphibian, amphibious vehicle",
+    "alternative": "pickup, pickup truck",
+    "original_score": 0.35865193605422974,
+    "margin": -0.08952730894088745
+  },
+  {
+    "filename": "n01592084_8813.JPEG",
+    "annotation_cls": "chickadee",
+    "predicted": "chickadee",
+    "alternative": "shoji",
+    "original_score": 0.352389931678772,
+    "margin": -0.09002485871315002
+  },
+  {
+    "filename": "n07871810_13401.JPEG",
+    "annotation_cls": "meat loaf, meatloaf",
+    "predicted": "meat loaf, meatloaf",
+    "alternative": "burrito",
+    "original_score": 0.34911227226257324,
+    "margin": -0.09024828672409058
+  },
+  {
+    "filename": "n01796340_4651.JPEG",
+    "annotation_cls": "ptarmigan",
+    "predicted": "ptarmigan",
+    "alternative": "tripod",
+    "original_score": 0.32836538553237915,
+    "margin": -0.0904117226600647
+  },
+  {
+    "filename": "n03854065_41887.JPEG",
+    "annotation_cls": "organ, pipe organ",
+    "predicted": "organ, pipe organ",
+    "alternative": "sax, saxophone",
+    "original_score": 0.3249579071998596,
+    "margin": -0.09056571125984192
+  },
+  {
+    "filename": "n02091244_2979.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "Ibizan hound, Ibizan Podenco",
+    "alternative": "Chihuahua",
+    "original_score": 0.37953534722328186,
+    "margin": -0.09080252051353455
+  },
+  {
+    "filename": "n13054560_3151.JPEG",
+    "annotation_cls": "bolete",
+    "predicted": "bolete",
+    "alternative": "tripod",
+    "original_score": 0.30639582872390747,
+    "margin": -0.09084443747997284
+  },
+  {
+    "filename": "n04146614_186.JPEG",
+    "annotation_cls": "school bus",
+    "predicted": "school bus",
+    "alternative": "dogsled, dog sled, dog sleigh",
+    "original_score": 0.3299332857131958,
+    "margin": -0.09125968813896179
+  },
+  {
+    "filename": "n04023962_25418.JPEG",
+    "annotation_cls": "punching bag, punch bag, punching ball, punchball",
+    "predicted": "punching bag, punch bag, punching ball, punchball",
+    "alternative": "breastplate, aegis, egis",
+    "original_score": 0.3056657314300537,
+    "margin": -0.0914309024810791
+  },
+  {
+    "filename": "n03376595_214.JPEG",
+    "annotation_cls": "folding chair",
+    "predicted": "folding chair",
+    "alternative": "swing",
+    "original_score": 0.3319610357284546,
+    "margin": -0.09148311614990234
+  },
+  {
+    "filename": "n07880968_4135.JPEG",
+    "annotation_cls": "burrito",
+    "predicted": "burrito",
+    "alternative": "Chihuahua",
+    "original_score": 0.3352968990802765,
+    "margin": -0.0916644036769867
+  },
+  {
+    "filename": "n04540053_14977.JPEG",
+    "annotation_cls": "volleyball",
+    "predicted": "volleyball",
+    "alternative": "ping-pong ball",
+    "original_score": 0.2950325310230255,
+    "margin": -0.09190642833709717
+  },
+  {
+    "filename": "n04532106_865.JPEG",
+    "annotation_cls": "vestment",
+    "predicted": "vestment",
+    "alternative": "military uniform",
+    "original_score": 0.3641977608203888,
+    "margin": -0.09210595488548279
+  },
+  {
+    "filename": "n07714571_11506.JPEG",
+    "annotation_cls": "head cabbage",
+    "predicted": "head cabbage",
+    "alternative": "shoji",
+    "original_score": 0.3362615406513214,
+    "margin": -0.09245136380195618
+  },
+  {
+    "filename": "n03314780_4253.JPEG",
+    "annotation_cls": "face powder",
+    "predicted": "face powder",
+    "alternative": "ping-pong ball",
+    "original_score": 0.3198992908000946,
+    "margin": -0.09264850616455078
+  },
+  {
+    "filename": "n11939491_16390.JPEG",
+    "annotation_cls": "daisy",
+    "predicted": "daisy",
+    "alternative": "chickadee",
+    "original_score": 0.33288490772247314,
+    "margin": -0.09297159314155579
+  },
+  {
+    "filename": "n01955084_217.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "predicted": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "alternative": "slug",
+    "original_score": 0.3684654235839844,
+    "margin": -0.0933779776096344
+  },
+  {
+    "filename": "n01774384_4447.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "predicted": "black widow, Latrodectus mactans",
+    "alternative": "harvestman, daddy longlegs, Phalangium opilio",
+    "original_score": 0.36571645736694336,
+    "margin": -0.09346997737884521
+  },
+  {
+    "filename": "n07871810_3291.JPEG",
+    "annotation_cls": "meat loaf, meatloaf",
+    "predicted": "meat loaf, meatloaf",
+    "alternative": "head cabbage",
+    "original_score": 0.3749317526817322,
+    "margin": -0.09447991847991943
+  },
+  {
+    "filename": "n01843065_5256.JPEG",
+    "annotation_cls": "jacamar",
+    "predicted": "jacamar",
+    "alternative": "toucan",
+    "original_score": 0.34259140491485596,
+    "margin": -0.09462262690067291
+  },
+  {
+    "filename": "n04200800_12704.JPEG",
+    "annotation_cls": "shoe shop, shoe-shop, shoe store",
+    "predicted": "shoe shop, shoe-shop, shoe store",
+    "alternative": "scale, weighing machine",
+    "original_score": 0.31321045756340027,
+    "margin": -0.0947522521018982
+  },
+  {
+    "filename": "n02895154_18312.JPEG",
+    "annotation_cls": "breastplate, aegis, egis",
+    "predicted": "breastplate, aegis, egis",
+    "alternative": "military uniform",
+    "original_score": 0.31290945410728455,
+    "margin": -0.09530778229236603
+  },
+  {
+    "filename": "n04146614_6692.JPEG",
+    "annotation_cls": "school bus",
+    "predicted": "school bus",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.3380875587463379,
+    "margin": -0.09534785151481628
+  },
+  {
+    "filename": "n02167151_10766.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "predicted": "ground beetle, carabid beetle",
+    "alternative": "black widow, Latrodectus mactans",
+    "original_score": 0.3178856372833252,
+    "margin": -0.0961979329586029
+  },
+  {
+    "filename": "n02727426_3121.JPEG",
+    "annotation_cls": "apiary, bee house",
+    "predicted": "apiary, bee house",
+    "alternative": "crate",
+    "original_score": 0.3075684905052185,
+    "margin": -0.09676826000213623
+  },
+  {
+    "filename": "n01774384_1241.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "predicted": "black widow, Latrodectus mactans",
+    "alternative": "black and gold garden spider, Argiope aurantia",
+    "original_score": 0.3609130382537842,
+    "margin": -0.09731364250183105
+  },
+  {
+    "filename": "n01843065_2313.JPEG",
+    "annotation_cls": "jacamar",
+    "predicted": "jacamar",
+    "alternative": "toucan",
+    "original_score": 0.33957523107528687,
+    "margin": -0.09788653254508972
+  },
+  {
+    "filename": "n01592084_3587.JPEG",
+    "annotation_cls": "chickadee",
+    "predicted": "chickadee",
+    "alternative": "ladle",
+    "original_score": 0.33568838238716125,
+    "margin": -0.09851592779159546
+  },
+  {
+    "filename": "n11939491_32011.JPEG",
+    "annotation_cls": "daisy",
+    "predicted": "daisy",
+    "alternative": "chickadee",
+    "original_score": 0.33719372749328613,
+    "margin": -0.09925752878189087
+  },
+  {
+    "filename": "n11939491_12973.JPEG",
+    "annotation_cls": "daisy",
+    "predicted": "daisy",
+    "alternative": "iPod",
+    "original_score": 0.3535369038581848,
+    "margin": -0.09945371747016907
+  },
+  {
+    "filename": "n03095699_8455.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "container ship, containership, container vessel",
+    "alternative": "dock, dockage, docking facility",
+    "original_score": 0.3536655902862549,
+    "margin": -0.09969612956047058
+  },
+  {
+    "filename": "n04540053_17746.JPEG",
+    "annotation_cls": "volleyball",
+    "predicted": "volleyball",
+    "alternative": "swing",
+    "original_score": 0.3089548945426941,
+    "margin": -0.1009206473827362
+  },
+  {
+    "filename": "n04525305_11743.JPEG",
+    "annotation_cls": "vending machine",
+    "predicted": "vending machine",
+    "alternative": "punching bag, punch bag, punching ball, punchball",
+    "original_score": 0.34169724583625793,
+    "margin": -0.10094283521175385
+  },
+  {
+    "filename": "n04548362_3029.JPEG",
+    "annotation_cls": "wallet, billfold, notecase, pocketbook",
+    "predicted": "wallet, billfold, notecase, pocketbook",
+    "alternative": "notebook, notebook computer",
+    "original_score": 0.3496088981628418,
+    "margin": -0.10191912949085236
+  },
+  {
+    "filename": "n04146614_4998.JPEG",
+    "annotation_cls": "school bus",
+    "predicted": "school bus",
+    "alternative": "dogsled, dog sled, dog sleigh",
+    "original_score": 0.3337119221687317,
+    "margin": -0.10194681584835052
+  },
+  {
+    "filename": "n03832673_7644.JPEG",
+    "annotation_cls": "notebook, notebook computer",
+    "predicted": "notebook, notebook computer",
+    "alternative": "iPod",
+    "original_score": 0.3260270059108734,
+    "margin": -0.10199436545372009
+  },
+  {
+    "filename": "n03314780_18155.JPEG",
+    "annotation_cls": "face powder",
+    "predicted": "face powder",
+    "alternative": "ping-pong ball",
+    "original_score": 0.31403446197509766,
+    "margin": -0.10394221544265747
+  },
+  {
+    "filename": "n04141975_41512.JPEG",
+    "annotation_cls": "scale, weighing machine",
+    "predicted": "scale, weighing machine",
+    "alternative": "tripod",
+    "original_score": 0.3821260929107666,
+    "margin": -0.10574197769165039
+  },
+  {
+    "filename": "n02256656_9855.JPEG",
+    "annotation_cls": "cicada, cicala",
+    "predicted": "cicada, cicala",
+    "alternative": "iPod",
+    "original_score": 0.34247273206710815,
+    "margin": -0.10574416816234589
+  },
+  {
+    "filename": "n03854065_18804.JPEG",
+    "annotation_cls": "organ, pipe organ",
+    "predicted": "organ, pipe organ",
+    "alternative": "vestment",
+    "original_score": 0.3807438910007477,
+    "margin": -0.10581713914871216
+  },
+  {
+    "filename": "n03325584_18716.JPEG",
+    "annotation_cls": "feather boa, boa",
+    "predicted": "feather boa, boa",
+    "alternative": "parachute, chute",
+    "original_score": 0.3830462098121643,
+    "margin": -0.10589253902435303
+  },
+  {
+    "filename": "n03325584_25206.JPEG",
+    "annotation_cls": "feather boa, boa",
+    "predicted": "feather boa, boa",
+    "alternative": "bath towel",
+    "original_score": 0.361804336309433,
+    "margin": -0.10682454705238342
+  },
+  {
+    "filename": "n04525305_11734.JPEG",
+    "annotation_cls": "vending machine",
+    "predicted": "vending machine",
+    "alternative": "television, television system",
+    "original_score": 0.3754079341888428,
+    "margin": -0.10710221529006958
+  },
+  {
+    "filename": "n03218198_1617.JPEG",
+    "annotation_cls": "dogsled, dog sled, dog sleigh",
+    "predicted": "dogsled, dog sled, dog sleigh",
+    "alternative": "collie",
+    "original_score": 0.3317723274230957,
+    "margin": -0.10714764893054962
+  },
+  {
+    "filename": "n03095699_30106.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "predicted": "container ship, containership, container vessel",
+    "alternative": "dock, dockage, docking facility",
+    "original_score": 0.34096020460128784,
+    "margin": -0.10736072063446045
+  },
+  {
+    "filename": "n02256656_508.JPEG",
+    "annotation_cls": "cicada, cicala",
+    "predicted": "cicada, cicala",
+    "alternative": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "original_score": 0.3666086196899414,
+    "margin": -0.10793182253837585
+  },
+  {
+    "filename": "n04540053_1907.JPEG",
+    "annotation_cls": "volleyball",
+    "predicted": "volleyball",
+    "alternative": "shoji",
+    "original_score": 0.3298511505126953,
+    "margin": -0.10836878418922424
+  },
+  {
+    "filename": "n07714571_1813.JPEG",
+    "annotation_cls": "head cabbage",
+    "predicted": "head cabbage",
+    "alternative": "jackfruit, jak, jack",
+    "original_score": 0.345107764005661,
+    "margin": -0.10843998193740845
+  },
+  {
+    "filename": "n01843065_2804.JPEG",
+    "annotation_cls": "jacamar",
+    "predicted": "jacamar",
+    "alternative": "chickadee",
+    "original_score": 0.3396517038345337,
+    "margin": -0.10858526825904846
+  },
+  {
+    "filename": "n01629819_25373.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "predicted": "European fire salamander, Salamandra salamandra",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.35223203897476196,
+    "margin": -0.10873737931251526
+  },
+  {
+    "filename": "n07714571_11295.JPEG",
+    "annotation_cls": "head cabbage",
+    "predicted": "head cabbage",
+    "alternative": "shoji",
+    "original_score": 0.3355952799320221,
+    "margin": -0.11074048280715942
+  },
+  {
+    "filename": "n03218198_17447.JPEG",
+    "annotation_cls": "dogsled, dog sled, dog sleigh",
+    "predicted": "dogsled, dog sled, dog sleigh",
+    "alternative": "chain",
+    "original_score": 0.36393725872039795,
+    "margin": -0.11113202571868896
+  },
+  {
+    "filename": "n02256656_4786.JPEG",
+    "annotation_cls": "cicada, cicala",
+    "predicted": "cicada, cicala",
+    "alternative": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "original_score": 0.36715054512023926,
+    "margin": -0.11281317472457886
+  },
+  {
+    "filename": "n02256656_2747.JPEG",
+    "annotation_cls": "cicada, cicala",
+    "predicted": "cicada, cicala",
+    "alternative": "ground beetle, carabid beetle",
+    "original_score": 0.3408242464065552,
+    "margin": -0.11363214254379272
+  },
+  {
+    "filename": "n04141975_36928.JPEG",
+    "annotation_cls": "scale, weighing machine",
+    "predicted": "scale, weighing machine",
+    "alternative": "television, television system",
+    "original_score": 0.35719653964042664,
+    "margin": -0.11507956683635712
+  },
+  {
+    "filename": "n01796340_9314.JPEG",
+    "annotation_cls": "ptarmigan",
+    "predicted": "ptarmigan",
+    "alternative": "English springer, English springer spaniel",
+    "original_score": 0.365208238363266,
+    "margin": -0.11792472004890442
+  },
+  {
+    "filename": "n01592084_4537.JPEG",
+    "annotation_cls": "chickadee",
+    "predicted": "chickadee",
+    "alternative": "shoji",
+    "original_score": 0.3420976996421814,
+    "margin": -0.11888480186462402
+  },
+  {
+    "filename": "n02091244_2456.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "predicted": "Ibizan hound, Ibizan Podenco",
+    "alternative": "English springer, English springer spaniel",
+    "original_score": 0.39801299571990967,
+    "margin": -0.12655693292617798
+  },
+  {
+    "filename": "n01629819_6311.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "predicted": "European fire salamander, Salamandra salamandra",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.36470451951026917,
+    "margin": -0.12726201117038727
+  },
+  {
+    "filename": "n01843065_5830.JPEG",
+    "annotation_cls": "jacamar",
+    "predicted": "jacamar",
+    "alternative": "chickadee",
+    "original_score": 0.36673080921173096,
+    "margin": -0.129948228597641
+  },
+  {
+    "filename": "n01629819_24909.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "predicted": "European fire salamander, Salamandra salamandra",
+    "alternative": "chain",
+    "original_score": 0.3728161156177521,
+    "margin": -0.13495081663131714
+  },
+  {
+    "filename": "n01629819_18071.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "predicted": "European fire salamander, Salamandra salamandra",
+    "alternative": "amphibian, amphibious vehicle",
+    "original_score": 0.37973880767822266,
+    "margin": -0.14590740203857422
+  }
+]
