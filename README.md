@@ -8,7 +8,7 @@
 | 实验 | 运行说明 | 实验报告 | 主要结果 |
 | --- | --- | --- | --- |
 | 实验一 · 基于 CLIP 的噪声标签检测 | [环境与运行步骤](Experiment1/README.md) | [PDF](Experiment1/钱礼欣-实验一.pdf) · [Word](Experiment1/钱礼欣-实验一.docx) | [50 条修正记录](Experiment1/noisy_labels.json) |
-| 实验二 · 本地多模态文献与图像管理助手 | [命令与运行截图](Experiment2/local_multimodal_assistant/README.md) | [PDF](Experiment2/钱礼欣-实验二.pdf) · [Word](Experiment2/钱礼欣-实验二.docx) | [六分类归档结果](Experiment2/check.12/papers6/) |
+| 实验二 · 本地多模态文献与图像管理助手 | [命令与运行截图](Experiment2/README.md) | [PDF](Experiment2/钱礼欣-实验二.pdf) · [Word](Experiment2/钱礼欣-实验二.docx) | [六分类归档结果](Experiment2/check.12/papers6/) |
 
 ## 实验一　噪声标签检测
 
@@ -47,6 +47,6 @@ python main.py search_image "一只狗" --top-k 3 --show --store ./db
 
 ### 数据与测试记录
 
-- [test_data](Experiment2/test_data/) 保存原始论文和图片。分类整理默认移动文件，复现实验时请使用副本，具体命令见[单篇分类与批量整理](Experiment2/local_multimodal_assistant/README.md#单篇分类与批量整理)。
+- [test_data](Experiment2/test_data/) 保存原始论文和图片。分类整理默认移动文件，复现实验时请使用副本，具体命令见[单篇分类与批量整理](Experiment2/README.md#单篇分类与批量整理)。
 - [check.12](Experiment2/check.12/) 保存本次测试的副本和索引。`full_db` 对应原始论文与图片，`single_test` 对应单篇分类，`papers6` 和 `classify6_db` 对应最终六分类结果。其余目录包含前期小样本测试和未完成的三分类测试。
 - 索引元数据记录的是实验机器上的绝对路径。换到其他机器后，请按上述命令在本机重新建库。图片预览保存为 `db/image_preview.png`。
