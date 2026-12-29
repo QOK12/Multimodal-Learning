@@ -7,8 +7,8 @@
 
 | 实验 | 运行说明 | 实验报告 | 主要结果 |
 | --- | --- | --- | --- |
-| 实验一 · 基于 CLIP 的噪声标签检测 | [环境与运行步骤](Experiment1/README.md) | [钱礼欣-实验一.docx](Experiment1/钱礼欣-实验一.docx) | [50 条修正记录](Experiment1/noisy_labels.json) |
-| 实验二 · 本地多模态文献与图像管理助手 | [命令与运行截图](Experiment2/local_multimodal_assistant/README.md) | [钱礼欣-实验二.docx](Experiment2/钱礼欣-实验二.docx) | [六分类归档结果](Experiment2/check.12/papers6/) |
+| 实验一 · 基于 CLIP 的噪声标签检测 | [环境与运行步骤](Experiment1/README.md) | [PDF](Experiment1/钱礼欣-实验一.pdf) · [Word](Experiment1/钱礼欣-实验一.docx) | [50 条修正记录](Experiment1/noisy_labels.json) |
+| 实验二 · 本地多模态文献与图像管理助手 | [命令与运行截图](Experiment2/local_multimodal_assistant/README.md) | [PDF](Experiment2/钱礼欣-实验二.pdf) · [Word](Experiment2/钱礼欣-实验二.docx) | [六分类归档结果](Experiment2/check.12/papers6/) |
 
 ## 实验一　噪声标签检测
 
